@@ -1066,12 +1066,14 @@ The companion note, Row bounds for two ways of writing n as a sum of two cubes, 
 
 ### How to check
 
+Run each line from the top folder of the package.
+
 ```text
 python3 checks/check_claim.py            # five seconds, Python only: 59 checks, ends with ALL CHECKS PASS
 python3 checks/check_claim12.py          # ten seconds, Python only: 46 checks of the run for 12
 python3 checks/rerun_chunk.py --quick    # three chunks again, compared with the ledger
-cd lean && lake exe cache get && lake build
-sh certificates/regen.sh                 # every certificate and generated Lean file again
+(cd lean && lake exe cache get && lake build)     # ten minutes: Lean checks every theorem
+(cd lean && sh certificates/regen.sh)    # every certificate and generated Lean file again
 python3 candidates/check_candidates.py   # one second: the 88 numbers with 13 to 100 ways, every way
 python3 candidates/find_candidates.py --verify    # four minutes: the search of section 10 again, same numbers
 python3 taxicab/taxicab.py               # ten seconds: sections 8 and 9, ends with ALL CHECKS PASS

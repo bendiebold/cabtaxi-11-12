@@ -76,6 +76,8 @@ that was used as a blind test. On 28 December 2026 it also reviewed the rounding
 
 ## Check it yourself
 
+Run each command from the top folder of the package.
+
 | Time | What to run | What it shows |
 | --- | --- | --- |
 | 5 seconds | `python3 checks/check_claim.py` | 59 checks with plain arithmetic: the eleven ways, the 37 numbers with ten or more ways, the search limits, the plan, the ledger, the counts, the certificates, the second and third runs, the job list of the Cabtaxi(12) scan |
@@ -87,7 +89,7 @@ that was used as a blind test. On 28 December 2026 it also reviewed the rounding
 | 1 to 2 minutes | `python3 checks/check_split_rows.py` | Needs gcc on x86-64 Linux. The 810 rows of the search for 12 that ran in parts: every lattice basis worked out again in whole numbers, and every row counted whole against the ledger. With `--quick`, half a minute |
 | 3 minutes | `python3 checks/rerun_chunk.py --quick` | Builds the table of norms and reruns three chunks of the search. Each must match its line of the ledger |
 | 1 minute more | `python3 checks/rerun_chunk.py --rs17 --quick` | The same three chunks with the changed program of the third run |
-| 10 minutes | `cd lean && lake exe cache get && lake build` | Lean checks every theorem |
+| 10 minutes | `(cd lean && lake exe cache get && lake build)` | Lean checks every theorem |
 | Hours | `python3 checks/rerun_chunk.py IDX ...` | Rerun any of the 16,279 chunks you like |
 | Days | Your own search | The real test. A plain search of all sums of two cubes up to the number, by any method, settles it |
 
@@ -208,7 +210,7 @@ Curran and Sefika Ozturk.
 
 ## What is not verified
 
-- **The search program.** Lean checks theorems, not C code. Nobody has reviewed `search/rs14.c`. That it visits
+- **The search program.** Lean checks theorems, not C code. No person has reviewed `search/rs14.c`. That it visits
   everything the Row Theorem names rests on tests: plain search of small ranges and of seven windows, a blind
   test against an independent engine, published lists, and the known values Cabtaxi(8), (9) and (10). A third
   full run with the lattice step rewritten found the same records (`rerun/`). The rounding in the three search
@@ -224,7 +226,7 @@ Curran and Sefika Ozturk.
   else. Neither is a rerun by someone else with their own program.
 - **The Lean statements.** Lean checks that the proofs prove the statements as written. Nobody else has yet
   compared those statements with the write-up. `lean/README.md` lists the few definitions to read.
-- **The added results** (write-up, sections 8 to 10). Nobody has checked them. The bound for Taxicab(7) rests
+- **The added results** (write-up, sections 8 to 10). No person has checked them. The bound for Taxicab(7) rests
   on the one run of the search for 12. The numbers with 13 to 100 ways are upper bounds, which Lean checks;
   that each is the least of its family rests on a program with a self-test and no reviewer. Su's bounds,
   Butler's lists and Boyer's bounds were checked against the sources themselves in a browser on 27 December

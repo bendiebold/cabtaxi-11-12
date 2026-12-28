@@ -9,7 +9,7 @@ This folder holds the run that says so: the programs as they ran, the checks, an
 it rests on is in `../lean/` and `../writeup/`; the preparation (the program, the job list, the pilots) is in
 `../prep12/`.
 
-Run `python3 ../checks/check_claim12.py` first. It takes five seconds and recomputes every sum on this page
+Run `python3 ../checks/check_claim12.py` first. It takes ten seconds and recomputes every sum on this page
 from the files in `results/`.
 
 ## 1. The run in order
@@ -122,9 +122,12 @@ ten and one with eleven: the same 621 numbers, with the same ways, as the search
 ## 6. What is not verified
 
 - **The scan for 12 ran once.** Only the 810 largest rows ran twice. For 11 there were three full runs.
-- **The scan program** `rs18.c` is unreviewed C. Lean checks the theorems, not the program. What stands
-  behind the program is in `../prep12/` and `../rerun/`: plain search of windows near the claimed value, the
-  full searches for 9, 10 and 11 run again with the changed lattice step, rows run whole and in parts.
+- **The scan program** `rs18.c` is C that no person has reviewed. Lean checks the theorems, not the program.
+  What stands behind the program is in `../prep12/` and `../rerun/`: plain search of windows near the claimed
+  value, the full searches for 9, 10 and 11 run again with the changed lattice step, rows run whole and in
+  parts. The rounding in it has an error analysis by ChatGPT (`../review/roundoff/`), checked in part by
+  Claude with its own programs (`../checks/check_split_rows.py`). No person has read either, and they cover
+  the rounding only.
 - **No outside rerun, no review.** Nobody outside the project has run or read any of this.
 - **The proof takes two facts from the computation**: that the scan found every solution on every row of the
   table, and that the count is right. Lean proves that these two facts give the claim

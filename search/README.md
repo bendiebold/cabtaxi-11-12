@@ -12,8 +12,9 @@
 
 The mathematics behind `rs14.c` is the Row Theorem (`THEOREMS.md`). The program sets the ranges of its lattice
 walks in floating point with safety margins and confirms every solution in exact integers before writing it.
-Nobody has reviewed this program. `checks/rerun_chunk.py` reruns any chunk and compares it with the ledger
-`results/m11/chunks_m11.csv`.
+No person has reviewed this program. The rounding in it has an error analysis by ChatGPT (`review/roundoff/`),
+checked in part by Claude (write-up, Rounding in the search programs); they cover the rounding only.
+`checks/rerun_chunk.py` reruns any chunk and compares it with the ledger `results/m11/chunks_m11.csv`.
 
 The ledger has one line per chunk: the rectangle, the counters, the number of records, the SHA-256 of the
 chunk's output file, the fingerprint, and the processor time.

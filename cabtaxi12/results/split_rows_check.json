@@ -1,0 +1,57 @@
+{
+ "rows": 810,
+ "parts": 5598,
+ "systems": 7240,
+ "lattices": 639632,
+ "bases_equal_to_the_whole_number_reduction": 639632,
+ "systems_with_exactly_the_divisors_of_D": 7240,
+ "double": {
+  "accepted steps": 325206,
+  "comparisons": 1290044,
+  "comparisons needing the bound": 1566,
+  "equal lengths, exact": 808,
+  "exact comparisons": 1288478,
+  "exact half-way quotients": 8268,
+  "quotients": 964838
+ },
+ "long_double": {
+  "comparisons": 645648,
+  "comparisons needing the bound": 3,
+  "equal lengths, exact": 6824,
+  "exact comparisons": 645645,
+  "exact half-way quotients": 6016,
+  "quotients": 639632
+ },
+ "smallest_margin_in_rounding_units": {
+  "comparison, double": 1003000.0,
+  "comparison, long double": 7.906e+18,
+  "quotient, double": 531000000.0,
+  "quotient, long double": 2610000000000.0
+ },
+ "bar": 16,
+ "largest": {
+  "coordinate": 50654,
+  "form_coefficient": 15394958076,
+  "multiplier": 386,
+  "first_length_over_bound": 7.659e-08
+ },
+ "builds_with_the_same_bases": [
+  "-O0",
+  "-O3 -march=graniterapids",
+  "-O3 -march=icelake-server",
+  "-O3 -march=native",
+  "-O3 -march=native -ffp-contract=off",
+  "-O3 -march=sapphirerapids",
+  "-O3 -march=skylake-avx512",
+  "-O3 -march=x86-64",
+  "-O3 -march=znver2",
+  "-O3 -march=znver4"
+ ],
+ "builds_not_run_here": [],
+ "sha256_of_the_reductions_file": "d18ece195eae20ffaf4fcd2fe66c8f16a21abfe6bd55fa648cd1ee69a23c6c1a",
+ "rows_counted_whole": 810,
+ "rows_equal_to_the_ledger": 810,
+ "points_here": 3346644834065122,
+ "points_in_the_ledger": 3346644834065122,
+ "compiler": "gcc (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0"
+}

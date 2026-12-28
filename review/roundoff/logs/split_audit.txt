@@ -1,0 +1,17 @@
+PASS  Split jobs match ledger geometry and exact system, E, C, empty and pruned counts
+GCC -O3 -march=native
+Split rows 810, systems 7240, exact bases 639632, pruned 0, empty 0
+Max absolute coordinate 50654, quotient coordinate 101308, form coefficient 15394958076, reduction multiplier 386
+p=53   comparisons 1290044   requiring error bound 1566   exact equalities 808   divisions 964838   exact half ties 8268   accepted steps 325206
+p=64   comparisons 645648   requiring error bound 3   exact equalities 6824   divisions 639632   exact half ties 6016   accepted steps 0
+GCC -O3 -march=native -ffp-contract=off
+Split rows 810, systems 7240, exact bases 639632, pruned 0, empty 0
+Max absolute coordinate 50654, quotient coordinate 101308, form coefficient 15394958076, reduction multiplier 386
+p=53   comparisons 1290044   requiring error bound 1566   exact equalities 808   divisions 964838   exact half ties 8268   accepted steps 325206
+p=64   comparisons 645648   requiring error bound 3   exact equalities 6824   divisions 639632   exact half ties 6016   accepted steps 0
+GCC -O3 -march=x86-64
+Split rows 810, systems 7240, exact bases 639632, pruned 0, empty 0
+Max absolute coordinate 50654, quotient coordinate 101308, form coefficient 15394958076, reduction multiplier 386
+p=53   comparisons 1290044   requiring error bound 1566   exact equalities 808   divisions 964838   exact half ties 8268   accepted steps 325206
+p=64   comparisons 645648   requiring error bound 3   exact equalities 6824   divisions 639632   exact half ties 6016   accepted steps 0
+All split setups agree. No point scan or production part merge was performed.

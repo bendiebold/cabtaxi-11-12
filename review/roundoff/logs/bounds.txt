@@ -1,0 +1,5 @@
+PASS  Three source hashes and two sets of run parameters
+PASS  11  C=295442266273  Dmax=101556759  relative norm error < 0.000000017370605
+PASS  12  C=24468256664218  Dmax=1929578421  relative norm error < 0.000000815891747
+PASS  Conditioning, pruning, Gram matrix, endpoints, point screen and size estimates
+Scope: scalar inequalities. Arithmetic hypotheses and the proof in the note are required.

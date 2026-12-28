@@ -71,7 +71,8 @@ And I decided to post everything, with what could still be wrong.
 The AI systems' part: the proofs and the programs. Claude (Anthropic) derived the theorems, wrote the proofs,
 the programs and the Lean files, and ran the computation. ChatGPT (OpenAI) refereed the proofs, found the exact
 constant of the two-way bound, supplied the eleven-way case of the Cap Theorem, and wrote an independent engine
-that was used as a blind test.
+that was used as a blind test. On 28 December 2026 it also reviewed the rounding in the search programs
+(`review/roundoff/`), and Claude checked that review with programs of its own.
 
 ## Check it yourself
 
@@ -82,6 +83,8 @@ that was used as a blind test.
 | 1 second | `python3 candidates/check_candidates.py` | The 88 numbers with 13 to 100 ways: every way of every number, and the comparison with the published bounds |
 | 10 seconds | `python3 taxicab/taxicab.py` | How far the lists are complete, the counts of Hollerbach and Butler, and that no listed number has seven ways in positive cubes |
 | 4 minutes | `python3 candidates/find_candidates.py --verify` | Finds the 88 numbers again from the points of the 56 curves |
+| 2 minutes | `python3 candidates/check_height_limit.py` | The height limit of that search: raising it from 140 to 150 adds 77,773 points, none of which counts |
+| 1 to 2 minutes | `python3 checks/check_split_rows.py` | Needs gcc on x86-64 Linux. The 810 rows of the search for 12 that ran in parts: every lattice basis worked out again in whole numbers, and every row counted whole against the ledger. With `--quick`, half a minute |
 | 3 minutes | `python3 checks/rerun_chunk.py --quick` | Builds the table of norms and reruns three chunks of the search. Each must match its line of the ledger |
 | 1 minute more | `python3 checks/rerun_chunk.py --rs17 --quick` | The same three chunks with the changed program of the third run |
 | 10 minutes | `cd lean && lake exe cache get && lake build` | Lean checks every theorem |
@@ -155,8 +158,8 @@ the range of 12. The rows are about 1.2 x 10^11 and 6.4 x 10^12.
 - The finished search for 12: the value, and the complete list of the 88 eleven-way numbers below it.
 - The records themselves: every pair of ways the two searches found, 962 billion of them, and from them a
   written-out list of every counted number with four or more ways: 402,032,775 numbers up to the twelve-way
-  number, each with all its ways (`cabtaxi12/dataset/`). The 168,743 of them with five or more ways that are
-  not a smaller number times a cube are in the package as one file.
+  number, each with all its ways (`cabtaxi12/dataset/`). The 168,743 of them with five or more ways and no
+  factor common to all their ways are in the package as one file.
   A further list has one line for every number the searches saw with two or more ways: 893,981,193,343 lines
   for the second search and 27,340,183,057 for the first, kept with the records and read back whole.
 - Four observations from the second search, none of them proved (write-up, section 7): the 13,734 numbers with nine
@@ -208,7 +211,9 @@ Curran and Sefika Ozturk.
 - **The search program.** Lean checks theorems, not C code. Nobody has reviewed `search/rs14.c`. That it visits
   everything the Row Theorem names rests on tests: plain search of small ranges and of seven windows, a blind
   test against an independent engine, published lists, and the known values Cabtaxi(8), (9) and (10). A third
-  full run with the lattice step rewritten found the same records (`rerun/`).
+  full run with the lattice step rewritten found the same records (`rerun/`). The rounding in the three search
+  programs has an error analysis by ChatGPT (`review/roundoff/`), checked in part by Claude with its own
+  programs (`checks/check_split_rows.py`). No person has read either, and they cover the rounding only.
 - **The search for 12 ran once.** The program is `rs18.c`, made from the program of the third run for 11 by
   the changes listed below, and it is as unreviewed as the others. What stands behind the one run: every
   stored file read back against its fingerprint, the 810 largest rows computed twice with equal results, the
@@ -238,9 +243,10 @@ Curran and Sefika Ozturk.
 | `rerun/` | The third full run: the changed search program `rs17.c`, the scripts that make it from `rs14.c`, its totals and its ledger |
 | `prep12/` | The preparation of the Cabtaxi(12) search: first measurements and checks, and in `prep12/scan/` the program, the job list, the driver and the pilot runs of the scan |
 | `cabtaxi12/` | The Cabtaxi(12) run: the driver as run, the programs that check the stored files, the count programs, the programs that write the lists, a first analysis of the results (`cabtaxi12/insights/`), and in `cabtaxi12/results/` the ledger with one line per job, the totals, both counts range by range, the 13,734 numbers with nine or more ways and the certificate of the 89 with eleven or more |
-| `candidates/` | The 88 numbers with 13 to 100 ways and every way, the program that finds them, the published bounds they are compared with, and a checker |
+| `candidates/` | The 88 numbers with 13 to 100 ways and every way, the program that finds them, the published bounds they are compared with, a checker, and a check of the height limit |
 | `taxicab/` | Sums of two positive cubes: the script and report behind Taxicab(7) > 8.09 x 10^26, the 244 primitive numbers with five or more positive ways, every number below 10^23 with four or more, and Butler's lists as read |
-| `checks/` | `check_claim.py`, `check_claim12.py` and `rerun_chunk.py` |
+| `checks/` | `check_claim.py`, `check_claim12.py`, `rerun_chunk.py` and `check_split_rows.py` |
+| `review/` | ChatGPT's review of the rounding in the search programs, as delivered: report, scripts and logs (`review/roundoff/`) |
 | `SHA256SUMS` | A checksum for every file |
 
 The raw pair records are not here: 694 GB for 11 and 22.4 TB for 12. Any chunk or job of them can be made

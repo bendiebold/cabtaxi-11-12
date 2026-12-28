@@ -250,7 +250,7 @@ Two programs counted every one of the 1,024 ranges and agree; a third count in P
 `cabtaxi12/README.md`.
 
 Written out: every counted number with four or more ways, with all its ways, 402,032,775 lines
-(`cabtaxi12/dataset/README.md`). 1,238,079 of them are primitive, that is, not a smaller number times a cube:
+(`cabtaxi12/dataset/README.md`). 1,238,079 of them are primitive, that is, no whole number above 1 divides all of their ways:
 
 | Ways | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -314,3 +314,18 @@ exactly, by minimum cuts and a branch and bound (`candidates/find_candidates.py`
 
 The numbers have 30 digits at 13 ways, 228 at 50 and 709 at 100. They are upper bounds. Nothing here says that
 a smaller number with r ways does not exist.
+
+## 12. Rounding in the search programs, and the height limit
+
+ChatGPT (OpenAI) reviewed the floating-point steps of the three search programs (`review/roundoff/`). Its
+conclusion: with round-to-nearest arithmetic, 53-bit doubles and 64-bit long doubles, no step loses a point that
+has to be tested. Two programs of this package check what a computation can check (write-up, Rounding in the
+search programs, and section 10).
+
+| Check | Result |
+| --- | --- |
+| The 810 rows of the search for 12 that ran in parts: every reduction of a lattice basis worked out again in whole numbers (`checks/check_split_rows.py`) | 7,240 systems and 639,632 lattices; the program's basis every time, and the same in ten builds; every decision either exact or clear of its boundary by more than 60,000 times the bound on its rounding error |
+| The same 810 rows counted whole, against the totals over their parts in the ledger | 810 of 810 rows equal; 3,346,644,834,065,122 points |
+| The height limit of the search of section 11, raised from 140 to 150 (`candidates/check_height_limit.py`) | 77,773 more combinations of points, none with a denominator made of primes below 100,000 |
+
+The review and these checks are the work of AI systems. No person has checked them.

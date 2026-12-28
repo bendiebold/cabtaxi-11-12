@@ -1,0 +1,30 @@
+tag cnt, totals of 2026-12-27 09:56:21; second count of 2026-12-27 10:27:55
+first count complete: 1026 of 1026 units, 1024 of 1024 ranges                                    ok 
+stage A read every file of the plan (294793) with the fingerprint of its job                     ok 
+records into the count = the scan's total (933042863095 records, same fingerprint)               ok 
+stage A out = stage B in (records and fingerprint); repeats A 0, B 0                             ok 
+no unresolved number, no bad record, no group too big                                            ok (unresolved 0, bad 0, big groups 0)
+second count complete; equal to the first in every compared item on 1023 of 1024 ranges          ok 
+ranges with a difference: 1, each one only the first count's table top at 64 pair records (ranges [1023]) ok 
+totals: pair records per number equal once 64 and more are filed alike; seen ways per number equal ok 
+second count: records, numbers, candidates, fingerprint, digests = first count                   ok 
+second count: the table of exact ways = first count's                                            ok 
+list of numbers with 9 or more ways: 13734 lines = both counts                                   ok 
+most ways of any number: counted 12, seen 12, second count seen 12                               ok 
+
+records 933042863095, numbers 893981193343, candidates 18775244555
+numbers by exact ways (all candidates): {3: 18373211780, 4: 338657043, 5: 54639231, 6: 7589535, 7: 1020136, 8: 113096, 9: 12452, 10: 1193, 11: 88, 12: 1}
+   9 ways: 12452 numbers; smallest 424910390480793000; largest 1795848566232584361358393344
+  10 ways: 1193 numbers; smallest 933528127886302221000; largest 1791694716146910485700552000
+  11 ways: 88 numbers; smallest 261858398098545372249216; largest 1737368332256419000302528000
+  12 ways: 1 numbers; smallest 1796086752557922708257372544
+
+smallest listed number with 9 or more ways is the known Cabtaxi(9) = 424910390480793000          ok 
+smallest listed number with 10 or more ways is the known Cabtaxi(10) = 933528127886302221000     ok 
+smallest listed number with 11 or more ways is the known Cabtaxi(11) = 261858398098545372249216  ok 
+
+NUMBERS WITH 12 OR MORE WAYS: 1
+   1796086752557922708257372544  ways 12  cover number 11  seen 12  pair records 66
+exactly one number with 12 or more ways, it is N = 1796086752557922708257372544 and it has exactly 12 ok 
+
+RESULT: ALL 16 CHECKS OK

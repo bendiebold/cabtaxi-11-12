@@ -1,0 +1,102 @@
+taxicab.py : sums of two positive cubes in the lists of the two Cabtaxi searches
+
+Part 1. How far the lists are complete, by number of ways
+  A number is a candidate of the count when its recorded pairs have cover number at least 2.  By the Cap
+  Theorem a number n with m ways (3 <= m <= 13) is a candidate as soon as C_(m-1) n^(4/9) <= K, the row cap.
+  So the list of numbers with m or more ways is complete up to the largest X with C_(m-1)^9 X^4 <= K^9,
+  and never beyond the bound N of the search.
+  ways | search for 11 (K = 6162136409, N = 2.6186e+23) | search for 12 (K = 289433581691, N = 1.7961e+27)
+     4 | 3.8473e+22 | 2.2220e+26
+     5 | 6.3306e+22 | 3.6563e+26
+     6 | 9.9992e+22 | 5.7750e+26
+     7 | 1.4021e+23 | 8.0977e+26
+     8 | 1.8118e+23 | 1.0464e+27
+     9 | 2.2130e+23 | 1.2781e+27
+    10 | 2.6186e+23 (the bound of the search) | 1.5124e+27
+    11 | 2.6186e+23 (the bound of the search) | 1.7961e+27 (the bound of the search)
+    12 | 2.6186e+23 (the bound of the search) | 1.7961e+27 (the bound of the search)
+    13 | 2.6186e+23 (the bound of the search) | 1.7961e+27 (the bound of the search)
+  the bound for seven ways in the search for 12, in full: X7 = 809766799448453918141249261
+
+The list of the second search: 168743 numbers with five or more ways and no common factor among all their ways
+  (cabtaxi12/dataset/cabtaxi12_ways5plus_primitive.txt.gz); lines that fail a check: 0
+
+Part 2. Hollerbach's counts of numbers with six to ten ways (on Christian Boyer's page)
+  April 2010, below 10^22
+    published : 3535 6-way, 836 7-way, 170 8-way, 42 9-way, 6 10-way, no eleven-way
+    this list : 3535 6-way, 836 7-way, 170 8-way, 42 9-way, 6 10-way, eleven-way 0   -> equal
+  March 2011, below 2.61858 x 10^22, a tenth of the bound for 11
+    published : 4246 6-way, 997 7-way, 222 8-way, 53 9-way, 8 10-way, no eleven-way
+    this list : 4246 6-way, 997 7-way, 222 8-way, 53 9-way, 8 10-way, eleven-way 0   -> equal
+
+Part 3. Ways in positive cubes
+  listed numbers by number of ways in positive cubes: 0: 14293, 1: 43838, 2: 67318, 3: 36843, 4: 6002, 5: 427, 6: 22
+  least listed number with 4 positive ways: 6963472309248 (ways in all 5) ; it is Taxicab(4): True
+  least listed number with 5 positive ways: 48988659276962496 (ways in all 7) ; it is Taxicab(5): True
+  least listed number with 6 positive ways: 24153319581254312065344 (ways in all 8) ; it is Taxicab(6): True
+  most positive ways of any listed number: 6
+  The least number with seven positive ways has no common factor among all its ways (else divide it out), and
+  it has at least seven ways.  So if it is at most X7 it is on this list.  No listed number has seven.
+  Hence, if the search for 12 and the count are right:  Taxicab(7) > 809766799448453918141249261  (8.09767e+26).
+  Boyer's upper bound for Taxicab(7) is 24885189317885898975235988544 (2.4885e+28), which is 30.7 times X7.
+  A concurrent public project (Sefika Ozturk, https://sefikaozturk.com/ta7, page dated 2026-12-18) sets out to
+  prove that Taxicab(7) is that upper bound.  Its page reports the search run in C++ and the formal check not
+  yet run.  If that search is right, the bound above follows from it.  See the write-up, section 9.
+  numbers with five or more positive ways: 449 ; with no common factor among the positive ways: 244 ;
+    the other 205 are a cube times one of those (base number found on the list: 205 of 205)
+  with six positive ways and no common factor among them: 15 ; up to the complete range for six ways (5.7750e+26): 11 ; up to X7: 13
+      24153319581254312065344  (2.4153E+22)  ways in all 8
+      100347536855722268443968  (1.0035E+23)  ways in all 8
+      131564874138736741545024  (1.3156E+23)  ways in all 8
+      869296828638589225875000  (8.6930E+23)  ways in all 9
+      1317547017227852341749000  (1.3175E+24)  ways in all 7
+      8230545258248091551205888  (8.2305E+24)  ways in all 9
+      18739897591304984193957312  (1.8740E+25)  ways in all 7
+      18823431000968427932175168  (1.8823E+25)  ways in all 8
+      26287287319744419966543000  (2.6287E+25)  ways in all 8
+      98104370901736427032896000  (9.8104E+25)  ways in all 8
+      117521814003363975292155432  (1.1752E+26)  ways in all 10
+      724924693515463370314749000  (7.2492E+26)  ways in all 7
+      809496453559886879612245056  (8.0950E+26)  ways in all 8
+      1070389030254883955307783000  (1.0704E+27)  ways in all 7
+      1151031096182513182710850875  (1.1510E+27)  ways in all 8
+  with five or more: up to 10^23: 27 ; up to the complete range for five ways (3.6563e+26): 181 ; up to X7: 216 ; all listed: 244
+
+Part 4. Recount from divisors
+  every listed number with five or more positive ways, all of its ways found again from the divisors of n
+  (own factoring, 4n = s (s^2 + 3 t^2)): 449 numbers, 0 differences from the list
+  every 80th number of the whole list, the same way: 2110 numbers, 0 differences
+
+Part 5. Butler's count below 10^23 (on Christian Boyer's page, March 2010):
+  published: 867 four-way-or-higher Taxicab solutions below 10^23, no seven-way
+  the extract (every number below 10^23 with four or more positive ways): 27509 numbers, lines that fail a check: 0
+    every number                               : 27185 4-way, 323 5-way, 1 6-way ; in all 27509
+    no common factor among all the ways        : 1346 4-way, 43 5-way, 1 6-way ; in all 1390
+    no common factor among the positive ways   : 840 4-way, 26 5-way, 1 6-way ; in all 867   -> equal to Butler's 867
+    those 867 recounted from divisors: 0 differences
+
+Part 6. Butler's lists of known solutions, as read from his pages (butler_lists_as_read.json)
+  five-way-or-higher, below 10^23: on his list 27 ; on ours 27 ; his found on ours 27 ; ours not on his 0
+  five-way-or-higher, up to our complete range for 5 ways: on his list 178 ; on ours 181 ; his found on ours 178 ; ours not on his 3
+  five-way-or-higher, up to X7: on his list 211 ; on ours 216 ; his found on ours 211 ; ours not on his 5
+  five-way-or-higher, up to the Cabtaxi(12) value: on his list 237 ; on ours 244 ; his found on ours 237 ; ours not on his 7
+      not on his list: 444125936014518171101688  (4.4413E+23)  ways in all 7, positive 5
+      not on his list: 318019026427463064744488448  (3.1802E+26)  ways in all 5, positive 5
+      not on his list: 347317478703651780331495488  (3.4732E+26)  ways in all 6, positive 5
+      not on his list: 611100302727785031137680704  (6.1110E+26)  ways in all 6, positive 5
+      not on his list: 666063893823607038287619000  (6.6606E+26)  ways in all 7, positive 5
+      not on his list: 853152244333376252508315072  (8.5315E+26)  ways in all 6, positive 5
+      not on his list: 1255837393870010012087208000  (1.2558E+27)  ways in all 8, positive 5
+  six-way, below 10^23: on his list 1 ; on ours 1 ; his found on ours 1 ; ours not on his 0
+  six-way, up to our complete range for 6 ways: on his list 11 ; on ours 11 ; his found on ours 11 ; ours not on his 0
+  six-way, up to X7: on his list 13 ; on ours 13 ; his found on ours 13 ; ours not on his 0
+  six-way, up to the Cabtaxi(12) value: on his list 15 ; on ours 15 ; his found on ours 15 ; ours not on his 0
+  That match is on five digits, which is what his pages print.  His pages say the lists should be complete
+  to 10^23 and nearly complete beyond.
+  Against the pages themselves, opened in a browser on 2026-12-27 (fingerprints from butler_page_check.js):
+    five-way-or-higher: the 357 values in this package are the page's printed column: yes
+    five-way-or-higher: his 237 exact sums up to the Cabtaxi(12) value, from the decompositions on the page, are our list without the 7 above, number for number: yes
+    six-way: the 24 values in this package are the page's printed column: yes
+    six-way: his 15 exact sums up to the Cabtaxi(12) value, from the decompositions on the page, are our list, number for number: yes
+
+ALL CHECKS PASS

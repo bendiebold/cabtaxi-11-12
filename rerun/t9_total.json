@@ -1,0 +1,53 @@
+{
+ "run": "t9",
+ "kit": "m9",
+ "jobs": 242,
+ "closed": 242,
+ "bad": 0,
+ "fp": {
+  "n": 129063177,
+  "s1": 11544556857696454862,
+  "s2": 13428779242540701987,
+  "x": 9118551403613980400
+ },
+ "user_seconds": 6746.6,
+ "counters": {
+  "raw_pairs": 281911826,
+  "live_rows": 10049928,
+  "systems": 148872860,
+  "lattices_E": 8679202936,
+  "lattices_C": 8679202936,
+  "empty": 9518326904,
+  "points": 412000634362,
+  "quadruples": 184485236,
+  "unique_records": 129063177,
+  "pruned_lattices": 5834473496,
+  "prep_s": 103.8799999999998,
+  "lattice_s": 6753.929999999998
+ },
+ "cpus": {
+  "unknown": 242
+ },
+ "first_run": {
+  "fp": {
+   "n": 129063177,
+   "s1": 11544556857696454862,
+   "s2": 13428779242540701987,
+   "x": 9118551403613980400
+  },
+  "records": 129063177,
+  "raw_total": 281911826,
+  "user_seconds": 11669.0,
+  "counters": {
+   "live_rows": 10049928,
+   "systems": 148872860,
+   "lattices_E": 8679202936,
+   "lattices_C": 8679202936,
+   "empty": 9518326904,
+   "points": 412000634362,
+   "quadruples": 184485236,
+   "unique_records": 129063177
+  }
+ },
+ "same_records": true
+}

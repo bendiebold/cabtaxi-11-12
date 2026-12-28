@@ -1,0 +1,38 @@
+{
+  "title": "Cabtaxi(11) and Cabtaxi(12): a row search with a machine-checked cap",
+  "upload_type": "software",
+  "description": "<p><strong>Claims.</strong> The least positive integer that is a sum of two integer cubes in eleven ways (negative cubes and zero allowed) is 261858398098545372249216 = 568764<sup>3</sup> &times; 1423214, and the least in twelve ways is 1796086752557922708257372544 = 19<sup>3</sup> &times; 261858398098545372249216. Both numbers were found by Duncan Moore in 2008 as upper bounds; the claims here are that no smaller number has eleven ways and no smaller number has twelve.</p><p><strong>Status.</strong> Claimed, complete, and open for checking. The mathematics is checked in Lean 4 (34 files, 9,793 lines). For 11 the computation (117,111,997,439 rows, 28,908,865,599 records, 2,713 processor-hours) was run in full three times and found the same records each time. For 12 the computation (6,354,356,065,503 rows, 933,042,863,095 records, 91,881 processor-hours) was run once; every record file was read back against its fingerprint, the 810 largest rows were computed twice, and the records were counted by two programs and, for the 13,734 numbers with nine or more ways, a third time by a short Python program that uses SymPy's factoring. No mathematician has reviewed the work and nobody outside the project has rerun it.</p><p><strong>What is here.</strong> A Cap Theorem (which rows two ways of n must lie on) and a Row Theorem (a complete solution of one row for cubes of either sign), the Lean 4 project, the search programs, the plans and ledgers of both searches, the counts, a census of every number up to 1.7 &times; 10<sup>22</sup> with two or more ways, the 37 numbers with ten or more ways up to the first value, the 89 numbers with eleven or more ways up to the second, and scripts that recheck all of it in seconds (<code>python3 checks/check_claim.py</code>, <code>python3 checks/check_claim12.py</code>). Also here: the totals of two lists that are kept with the records, one of every number the search saw with two or more ways (893,981,193,343 lines) and one of every counted number with four or more ways (402,032,775), and as files the 168,743 of them with five or more ways that are not a smaller number times a cube. The write-up also records what the second search shows about the numbers themselves, with two conjectures: one about the rows of many-way numbers, and one that the count of pairs of ways up to x grows like x<sup>1/3</sup> (ln x)<sup>4</sup>, which is the form Manin's conjecture takes for the cubic surface x<sup>3</sup> + y<sup>3</sup> = z<sup>3</sup> + w<sup>3</sup>; the leading constant predicted by Peyre's formula, 2.8935 &times; 10<sup>-5</sup>, agrees with the one fitted to the data to 0.5%. Neither conjecture is proved. The numbers with nine or more ways lie on 56 elliptic curves, each with at least three independent rational points among the points the search saw. The known values sit on the same curves: Cabtaxi(6) to Cabtaxi(10) are all 152551 z<sup>3</sup>, and the two claimed values are 1423214 z<sup>3</sup>. One pass over all 933 billion pair records counts the points of that surface by largest coordinate up to 3.55 &times; 10<sup>8</sup>: a count published by Peyre and Tschinkel (12,137,664 points up to 100,000) is reproduced exactly, and the fitted leading constant is 1.005 &plusmn; 0.010 of the predicted one. The real density in that prediction is given in closed form (6.0442); the published numerical value is 6.1219, and the write-up says how the two were compared. Two further claims stand beside the first two (write-up, sections 8 to 10). For every r from 13 to 100 there is a number with r ways, an upper bound for Cabtaxi(r) checked in Lean, which is also the least number of a stated family of 7,165 points on 56 curves: equal to the published bounds in 30 cases, smaller for 33, 34 and 45 to 57 ways, and with no published bound found for 58 to 100. And no number up to 8.09 &times; 10<sup>26</sup> is a sum of two positive cubes in seven ways, so Taxicab(7) &gt; 8.09 &times; 10<sup>26</sup> if the search for 12 is right; the published lower bound is 10<sup>23</sup>, and a concurrent public project by Sefika Ozturk, not yet finished, aims at the exact value. The lists behind that bound reproduce the counts that Hollerbach and Butler published in 2010 and 2011.</p><p><strong>Who made it.</strong> Ben Diebold, a hobbyist, set the problem, the direction and the bar. The proofs, the programs and the Lean files were written by AI systems (Claude by Anthropic; ChatGPT by OpenAI as referee and for parts of the proofs) under his direction. Prior and concurrent work is credited in the write-up: Wooley, Heath-Brown, Boyer, Moore, Hollerbach, Bernstein, Butler, David Curran and Sefika Ozturk, and for the observations Manin, Peyre, Tschinkel, Browning, Sofos and Silverman, and for the added results Wroblewski, Su and Picard.</p>",
+  "creators": [
+    {
+      "name": "Diebold, Ben"
+    }
+  ],
+  "keywords": [
+    "cabtaxi numbers",
+    "taxicab numbers",
+    "sums of two cubes",
+    "Lean 4",
+    "Eisenstein integers",
+    "computer-assisted proof",
+    "OEIS A047696",
+    "Cabtaxi(11)",
+    "Cabtaxi(12)",
+    "Taxicab(7)",
+    "upper bounds"
+  ],
+  "license": "MIT",
+  "notes": "Proofs, programs and Lean files were written by AI systems under the author's direction. The claims await independent verification.",
+  "version": "1.0",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/bendiebold/cabtaxi-11-12",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://bendiebold.com/cabtaxi/",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    }
+  ]
+}

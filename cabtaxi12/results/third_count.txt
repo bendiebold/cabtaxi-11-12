@@ -1,0 +1,3 @@
+numbers checked: 13734; by number of ways: {9: 12452, 10: 1193, 11: 88, 12: 1}
+most ways: 12 (first such number 1796086752557922708257372544); largest prime factor met: 21019 (below 2^64)
+RESULT: every listed number has exactly the listed ways

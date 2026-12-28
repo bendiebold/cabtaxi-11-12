@@ -1,0 +1,17 @@
+{
+ "buckets": 256,
+ "all_ok": true,
+ "cover_hist_equal": true,
+ "records": 28908865599,
+ "numbers": 27340183057,
+ "candidates": 744978927,
+ "verdict_set": 20931959,
+ "bad_records": 0,
+ "ways_differ": 0,
+ "searched": 549,
+ "search_differ": 0,
+ "ten_way": 36,
+ "eleven": [
+  "261858398098545372249216"
+ ]
+}

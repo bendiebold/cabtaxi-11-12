@@ -1,0 +1,16 @@
+{
+ "m": 11,
+ "N": "261858398098545372249216",
+ "r": 9,
+ "THR": 3,
+ "K": 6162136409,
+ "Dmax": 101556759,
+ "C_cert": "2408251/10000000",
+ "raw_total": "117111997439",
+ "certificate_sha256": "1a4f2c72521e6c0f6a78d19a367b727a214596ef43b33c4bffe20976228be960",
+ "created": "2026-12-24 05:21:53",
+ "NB": 256,
+ "bitmap_path": "/s/norms.bin",
+ "bitmap_sha256": "2b52d3def9386abfdb46635f758ca5f6c2149b30516cb9784cd36b94c45a6c7a",
+ "bitmap_bytes": 782961649
+}

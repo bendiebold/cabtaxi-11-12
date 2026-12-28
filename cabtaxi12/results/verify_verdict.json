@@ -1,0 +1,22 @@
+{
+ "time": "2026-12-27 10:42:28",
+ "split_rows": 810,
+ "parts": 5598,
+ "rows_checked": 810,
+ "rows_ok": 810,
+ "rows_bad": [],
+ "parts_recomputed": 5598,
+ "parts_counters_ok": 5598,
+ "parts_counters_bad": [],
+ "parts_no_status": 0,
+ "parts_fp_same": 5598,
+ "parts_fp_differ": 0,
+ "parts_fp_bad": [],
+ "audit_thousands": 353,
+ "audit_whole_jobs": 351774,
+ "audit_ok": 351774,
+ "audit_bad": [],
+ "audit_nbad": 0,
+ "audit_torn": [],
+ "audit_ntorn": 0
+}

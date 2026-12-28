@@ -1,0 +1,20 @@
+returns: [[0, 0, 189909], [0, 1, 292358], [0, 2, 186883], [0, 505286], [1, -1, 283018], [2, -1, 0], [3, 0, 119001], [3, 1, 182868], [3, 2, 118495], [3, 3, 135558], [3, 218355], [4, -1, 0], [5, -1, 0], [6, -1, 218355], [7, -1, 0]]
+second call of a finished job: [1, -1, -1]
+  ok   split row (400,621) in 3 parts: merged fingerprint equals the whole row's
+  ok   whole row (873,802): fingerprint as measured before
+  ok   split row (7141,258) in 4 parts equals the same row run whole: fingerprint, points, lattices
+  ok   merged file of (7141,258) equals the whole job's file byte for byte
+  ok   rectangle near 2^31 with the shared table and with a window: same fingerprint and counters
+  ok   window job across 2^31 ran: raw pairs = sum of K // A
+  ok   window job at A = 2.5e11 ran: one d per A
+  ok   scan: 8 jobs, all done, none bad
+  ok   ledger: 8 lines of 24 fields
+job 2: {'raw_pairs': '200001', 'rows': '1527', 'live_rows': '1527', 'lattices_E': '998576', 'points': '2384', 'unique_records': '0'} user_s 0.91 bitmap_s 0.01
+job 4: {'raw_pairs': '1340134', 'rows': '20040', 'live_rows': '20040', 'lattices_E': '46796392', 'points': '28645776', 'unique_records': '0'} user_s 9.64 | job 7 bitmap_s 0.0
+job 5: {'raw_pairs': '536000', 'rows': '7901', 'live_rows': '7901', 'lattices_E': '18185376', 'points': '10852524', 'unique_records': '0'} user_s 3.65
+merge 0: {'records': 505286, 'part_records': 669150, 'files': 1, 'user_s': 7.38, 'merge_user_s': 0.01}
+RESULT PASSED
+
+real	1m11.975s
+user	1m11.008s
+sys	0m0.831s

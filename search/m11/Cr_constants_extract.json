@@ -1,0 +1,57 @@
+{
+ "2": {
+  "r": "2",
+  "C_cert": "0.8088261",
+  "note": "constant only; the certificate itself is in Cr_certificates.json of the source package"
+ },
+ "3": {
+  "r": "3",
+  "C_cert": "0.5647847",
+  "note": "constant only; the certificate itself is in Cr_certificates.json of the source package"
+ },
+ "4": {
+  "r": "4",
+  "C_cert": "0.4526417",
+  "note": "constant only; the certificate itself is in Cr_certificates.json of the source package"
+ },
+ "5": {
+  "r": "5",
+  "C_cert": "0.3694243",
+  "note": "constant only; the certificate itself is in Cr_certificates.json of the source package"
+ },
+ "6": {
+  "r": "6",
+  "C_cert": "0.3178907",
+  "note": "constant only; the certificate itself is in Cr_certificates.json of the source package"
+ },
+ "7": {
+  "r": "7",
+  "C_cert": "0.2836535",
+  "note": "constant only; the certificate itself is in Cr_certificates.json of the source package"
+ },
+ "8": {
+  "r": "8",
+  "C_cert": "0.2595259",
+  "note": "constant only; the certificate itself is in Cr_certificates.json of the source package"
+ },
+ "9": {
+  "r": "9",
+  "C_cert": "0.2408251",
+  "note": "constant only; the certificate itself is in Cr_certificates.json of the source package"
+ },
+ "10": {
+  "r": "10",
+  "C_cert": "0.2231077",
+  "note": "constant only; the certificate itself is in Cr_certificates.json of the source package"
+ },
+ "11": {
+  "r": "11",
+  "C_cert": "0.2080211",
+  "note": "constant only; the certificate itself is in Cr_certificates.json of the source package"
+ },
+ "12": {
+  "r": "12",
+  "C_cert": "0.1956982",
+  "note": "constant only; the certificate itself is in Cr_certificates.json of the source package"
+ }
+}

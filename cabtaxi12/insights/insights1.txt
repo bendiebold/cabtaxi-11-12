@@ -1,0 +1,146 @@
+1. CURVES  n = M k^3, M cube-free
+   numbers with 9+ ways: 13734 on 56 curves
+   curves that carry a number with 12 or more ways: 1
+   curves that carry a number with 11 or more ways: 7
+   curves that carry a number with 10 or more ways: 18
+   curves that carry a number with 9 or more ways: 56
+   curves by how many of the 13,734 numbers they carry (M, its factors, numbers, most ways, primitive points seen):
+     M = 152551       7 x 19 x 31 x 37                    5777 numbers, most ways 11,  34 primitive points
+     M = 1423214      2 x 13 x 19 x 43 x 67               1715 numbers, most ways 12,  31 primitive points
+     M = 4058099857   7 x 19 x 31 x 73 x 97 x 139         1387 numbers, most ways 11,  22 primitive points
+     M = 116776387    7 x 13 x 61 x 109 x 193             1350 numbers, most ways 11,  36 primitive points
+     M = 82652823799  7 x 13 x 19 x 43 x 73 x 97 x 157     665 numbers, most ways 11,  21 primitive points
+     M = 284871769    7 x 13 x 19 x 37 x 61 x 73           491 numbers, most ways 11,  18 primitive points
+     M = 21248733961  7 x 13 x 19 x 31 x 61 x 67 x 97      393 numbers, most ways 10,  25 primitive points
+     M = 564185788777 13 x 19 x 43 x 61 x 73 x 79 x 151    353 numbers, most ways 10,  16 primitive points
+     M = 259256407501 7 x 13 x 19 x 61 x 73 x 151 x 223    284 numbers, most ways 10,  17 primitive points
+     M = 525698       2 x 31 x 61 x 139                    280 numbers, most ways 10,  25 primitive points
+     M = 222859       7 x 13 x 31 x 79                     177 numbers, most ways  9,  20 primitive points
+     M = 3279211      13 x 31 x 79 x 103                   161 numbers, most ways 11,  17 primitive points
+     M = 4784137      31 x 37 x 43 x 97                     93 numbers, most ways 10,  16 primitive points
+     M = 526535       5 x 31 x 43 x 79                      88 numbers, most ways 10,  21 primitive points
+   the 6 largest curves carry 82.9% of the numbers; the 14 largest 96.2%; curves with a single number: 8
+   the 89 numbers with 11+ ways lie on 7 curves:
+     M = 1423214      36 numbers,  31 primitive points seen; k of the numbers: [568764, 1137528, 1156176, 1706292, 2275056, 2312352, 2843820, 3412584, 3468528, 3602172, 3981348, 4428900]
+     M = 116776387    22 numbers,  36 primitive points seen; k of the numbers: [373464, 531468, 746928, 1037400, 1048572, 1062936, 1120392, 1286376, 1333800, 1493856, 1514604, 1535352]
+     M = 152551       18 numbers,  34 primitive points seen; k of the numbers: [4206930, 5304390, 6950580, 7865130, 8413860, 10608780, 12297180, 12620790, 13535340, 13901160, 13915230, 15730260]
+     M = 4058099857    9 numbers,  22 primitive points seen; k of the numbers: [129948, 259896, 389844, 394548, 466284, 519792, 565656, 603876, 649740]
+     M = 3279211       2 numbers,  17 primitive points seen; k of the numbers: [6846840, 8091720]
+     M = 82652823799   1 numbers,  21 primitive points seen; k of the numbers: [169260]
+     M = 284871769     1 numbers,  18 primitive points seen; k of the numbers: [1338246]
+   N12 is on M = 1423214 with k = 10806516; N11 on M = 1423214 with k = 568764
+   curve M = 1423214: 31 primitive points seen, with 30 different z; the smallest z: [1, 2, 3, 7, 21, 63, 74, 122, 124, 133, 139, 229, 286, 365, 444, 475, 487, 1708, 3324, 3472, 3706, 6430, 9243, 12366]
+3. MORE WAYS BY SCALING  ways(M j^3) = number of primitive points whose z divides j
+   12 ways: n = 1796086752557922708257372544 = 1423214 x 10806516^3  (1.796e+27); seen points with z | j: 12; all ways of n by divisors: 12  = N12
+   13 ways: n = 308110458144384714689809795584 = 116776387 x 13818168^3  (3.081e+29); seen points with z | j: 13; all ways of n by divisors: 13
+   14 ways: n = 3424462108508996825708504669331456 = 1423214 x 1340007984^3  (3.424e+33); seen points with z | j: 14; all ways of n by divisors: 14
+   15 ways: n = 119860206095954108554485737248700928 = 116776387 x 1008726264^3  (1.199e+35); seen points with z | j: 15; all ways of n by divisors: 15
+   16 ways: n = 822121153612149230575217671788839665152 = 116776387 x 19165799016^3  (8.221e+38); seen points with z | j: 16; all ways of n by divisors: 16
+   17 ways: n = 228528345587492406268587814296067158147072 = 116776387 x 125082056736^3  (2.285e+41); seen points with z | j: 17; all ways of n by divisors: 17
+   the bounds for 13 to 17 ways printed (as ratios) in Su 2016: equal to the numbers above for [13, 14, 15, 16, 17]
+2. ROWS OF THE MANY-WAY NUMBERS  cap K12 = 289433581691; two-way constant of the Cap Theorem 0.80883
+   pairs of ways of the 13,734 numbers: 506863; pairs whose own row is above the cap: 0; largest own-row product: 129667406004 (0.4480 of the cap)
+   largest (own-row product) / n^(4/9) over all those pairs: 0.17569 at n = 504867922903005434519253696 (10 ways); the proven constant is 0.80883
+   12 ways (    1 numbers): least own-row product: median 3, max 3 | least cap with cover number 2: median 12, 99% 12, max 12 | with cover number 3: median 36, 99% 36, max 36 | largest own-row product of a number: median 18942224, max 18942224
+   11 ways (   88 numbers): least own-row product: median 3, max 234 | least cap with cover number 2: median 12, 99% 234, max 234 | with cover number 3: median 36, 99% 392, max 392 | largest own-row product of a number: median 23502500, max 5391823800
+   10 ways ( 1193 numbers): least own-row product: median 3, max 234 | least cap with cover number 2: median 3, 99% 707, max 707 | with cover number 3: median 14, 99% 1308, max 1308 | largest own-row product of a number: median 3587400, max 129667406004
+    9 ways (12452 numbers): least own-row product: median 3, max 420 | least cap with cover number 2: median 3, 99% 707, max 1308 | with cover number 3: median 14, 99% 1308, max 7320 | largest own-row product of a number: median 2844732, max 25404892968
+   over all 13,734 numbers: cover number 3 is reached at a cap of at most 7320 (n = 1556638980588441316365454656, 9 ways); for 99.9% of them at most 2331; the search used 289433581691
+   the ten largest such caps: [(2970, '2.497e+26', 9), (2970, '5.920e+26', 9), (2970, '1.156e+27', 9), (4020, '4.560e+26', 9), (4218, '3.682e+25', 9), (4218, '2.946e+26', 9), (4218, '9.942e+26', 9), (4776, '9.388e+26', 9), (4776, '1.550e+27', 9), (7320, '1.557e+27', 9)]
+   N12 itself: least own-row product 3; cover number 2 from cap 12; cover number 3 from cap 36; largest own-row product of its 66 pairs 18942224
+   least own-row product of a number, over all 13,734: the values that occur most: [(3, 7757), (2, 1947), (6, 1946), (234, 674), (144, 379), (60, 353), (8, 292), (26, 144), (12, 122), (18, 28)]
+4. CENSUS at the count's cut points (numbers by ways seen; complete below X0 = 9.9040e+25)
+   ranges wholly below X0: 331 of 1,024; numbers with 2+ ways below the last such cut (9.8696e+25): 286797322127
+   up to 4.6904e+19:       831303188 numbers with 2+ ways; 3+:      30385382; 4+:     1134298; 5+:     180799
+   up to 8.0106e+20:      2652848317 numbers with 2+ ways; 3+:      87610880; 4+:     2975643; 5+:     472930  growth exponent since the line above: 0.4089
+   up to 1.0626e+22:      7558182625 numbers with 2+ ways; 3+:     228519389; 4+:     7126130; 5+:    1129723  growth exponent since the line above: 0.4050
+   up to 9.7591e+22:     18426454320 numbers with 2+ ways; 3+:     518063015; 4+:    15027159; 5+:    2378359  growth exponent since the line above: 0.4019
+   up to 1.0064e+24:     46769302791 numbers with 2+ ways; 3+:    1221602503; 4+:    32878808; 5+:    5196617  growth exponent since the line above: 0.3992
+   up to 1.0031e+25:    116420735225 numbers with 2+ ways; 3+:    2835793676; 4+:    71008891; 5+:   11211163  growth exponent since the line above: 0.3966
+   up to 1.0019e+26 (above X0: seen only):    288500585090 numbers with 2+ ways; 3+:    6569752074; 4+:   153302656; 5+:   24184048  growth exponent since the line above: 0.3943
+   up to 9.9897e+26 (above X0: seen only):    710847178584 numbers with 2+ ways; 3+:   15171489853; 4+:   330514136; 5+:   52108357  growth exponent since the line above: 0.3921
+   up to 9.8696e+25:    286797322127 numbers with 2+ ways; 3+:    6533788646; 4+:   152532988; 5+:   24062797  growth exponent since the line above: 0.3921
+   up to 1.7961e+27 (above X0: seen only):    893981193343 numbers with 2+ ways; 3+:   18775249895; 4+:   402032775; 5+:   63375732  growth exponent since the line above: 0.3919
+   least-squares growth exponent of the count of numbers with 2+ ways, between 3.851e+21 and 9.870e+25: 0.3970  (4/9 = 0.4444, 5/9 = 0.5556)
+   2+ ways below X0: power fit exponent 0.3970 (rms 0.00316) | x^(1/3) (log x)^a fit: a = 3.569 (rms 0.00022) | local exponent at the start, middle, end: 0.4014 0.3949 0.3934
+   3+ ways below X0: power fit exponent 0.3665 (rms 0.00168) | x^(1/3) (log x)^a fit: a = 1.858 (rms 0.00008) | local exponent at the start, middle, end: 0.3688 0.3654 0.3646
+   4+ ways below X0: power fit exponent 0.3350 (rms 0.00083) | x^(1/3) (log x)^a fit: a = 0.096 (rms 0.00074) | local exponent at the start, middle, end: 0.3363 0.3345 0.3343
+   5+ ways below X0: power fit exponent 0.3346 (rms 0.00067) | x^(1/3) (log x)^a fit: a = 0.069 (rms 0.00061) | local exponent at the start, middle, end: 0.3356 0.3341 0.3339
+   6+ ways below X0: power fit exponent 0.3348 (rms 0.00092) | x^(1/3) (log x)^a fit: a = 0.084 (rms 0.00084) | local exponent at the start, middle, end: 0.3363 0.3342 0.3341
+5. PAIR COUNT against x^(1/3) times a polynomial in ln x (both searches; none of this is proved)
+   second search at its last complete cut point 9.8696e+25: 286797322127 numbers with 2+ ways, 300438320822 pairs of ways
+   pairs of ways: 14 points of the first search (10^9 to 10^22), 320 of the second (2 x 10^22 to 9.870e+25)
+     degree 3: all points rms 0.1311%, worst +0.855% | fitted to the first search, largest error on the second -1.648% | fitted to the second search, error at 10^15 -4.90%, at 10^9 -200.8% | top coefficient from all / second / first: 0.00557 / 0.00745 / 0.00487
+     degree 4: all points rms 0.0018%, worst +0.026% | fitted to the first search, largest error on the second -0.039% | fitted to the second search, error at 10^15 -0.07%, at 10^9 -2.8% | top coefficient from all / second / first: 2.88e-05 / 2.86e-05 / 2.8e-05
+       degree 4 on the 320 points of the second search: rms 2.28e-06; counting noise 1/sqrt(count) runs from 9.6e-06 to 1.8e-06
+       degree 4 from all points: count = x^(1/3) * (0.24353 + -0.0706601 L + 0.0139787 L^2 + 0.00109397 L^3 + 2.8785e-05 L^4), L = ln x
+       degree 4 fitted from 10^6: errors at 10^6, 10^7, 10^8: +0.04% -0.26% +0.44% (counts there 601, 2012, 6395)
+     degree 5: all points rms 0.0017%, worst +0.021% | fitted to the first search, largest error on the second +0.017% | fitted to the second search, error at 10^15 +0.72%, at 10^9 +52.6% | top coefficient from all / second / first: 1.98e-08 / -2.36e-07 / 4.74e-08
+     C x^(1/3) (ln x)^a over the same points: a = 3.347, rms 0.715%, worst -6.33%
+   numbers with two or more ways: 14 points of the first search (10^9 to 10^22), 320 of the second (2 x 10^22 to 9.870e+25)
+     degree 3: all points rms 0.1345%, worst +0.887% | fitted to the first search, largest error on the second -1.594% | fitted to the second search, error at 10^15 -5.63%, at 10^9 -246.5% | top coefficient from all / second / first: 0.00555 / 0.00742 / 0.00493
+     degree 4: all points rms 0.0048%, worst -0.046% | fitted to the first search, largest error on the second -0.129% | fitted to the second search, error at 10^15 -0.08%, at 10^9 +1.0% | top coefficient from all / second / first: 2.64e-05 / 2.92e-05 / 2.38e-05
+       degree 4 on the 320 points of the second search: rms 1.68e-05; counting noise 1/sqrt(count) runs from 9.9e-06 to 1.9e-06
+       degree 4 from all points: count = x^(1/3) * (-0.217854 + 0.181311 L + -0.0122402 L^2 + 0.00146754 L^3 + 2.64221e-05 L^4), L = ln x
+       degree 4 fitted from 10^6: errors at 10^6, 10^7, 10^8: -0.02% -0.01% +0.24% (counts there 485, 1607, 5167)
+     degree 5: all points rms 0.0029%, worst -0.040% | fitted to the first search, largest error on the second -0.032% | fitted to the second search, error at 10^15 +0.27%, at 10^9 +27.9% | top coefficient from all / second / first: 8.75e-08 / -9.4e-08 / 7.71e-08
+     C x^(1/3) (ln x)^a over the same points: a = 3.484, rms 0.519%, worst -5.25%
+6. THE PREDICTED CONSTANT (Manin and Peyre, for the count by value; the real density and the arithmetic are this project's)
+   density of primitive solutions mod p^k by direct count, p = 2, 3, 5, 7, 13: as in the formula (2 at p = 3)
+   G = 0.0931992 (primes to 10^7 and a tail term), sigma = 9.363037, L(1,chi)^3 = 0.221006
+   points by value ~ 0.075000 B (ln B)^3 ; primitive pairs ~ 3.47220e-04 x^(1/3) (ln x)^3 ; ALL PAIRS ~ C x^(1/3) (ln x)^4 with C = 2.89350e-05
+   pairs, 334 points: five coefficients free: top 2.8785e-05 (0.9948 of C), rms 0.00184%, on the second search's points 2.28e-06
+   top coefficient held at 0.95 C: rms 0.00618%, on the second search's points 3.85e-05
+   top coefficient held at 0.99 C: rms 0.00195%, on the second search's points 6.09e-06
+   top coefficient held at 1.00 C: rms 0.00196%, on the second search's points 2.26e-06
+   top coefficient held at 1.01 C: rms 0.00272%, on the second search's points 1.03e-05
+   top coefficient held at 1.05 C: rms 0.00750%, on the second search's points 4.27e-05
+7. PLAIN SEARCH of every number up to 10^15 (pairs_bf.c, output pairs_to_1e15.txt.gz)
+   13223167998 ways, 8951321 numbers with 2+ ways, 10052408 pairs, 2541168 primitive pairs
+   numbers and pairs equal the first search's census below 10^15
+   below 10^9: 7333 primitive pairs; two sums 8.5%, one of each 53.8%, two differences 37.7%  (limits predicted: 11.1, 44.4, 44.4)
+   below 10^12: 146040 primitive pairs; two sums 8.8%, one of each 51.4%, two differences 39.8%  (limits predicted: 11.1, 44.4, 44.4)
+   below 10^15: 2541168 primitive pairs; two sums 9.2%, one of each 49.8%, two differences 41.1%  (limits predicted: 11.1, 44.4, 44.4)
+   primitive pairs, 10^6 to 10^15, degree 2: top coefficient 3.5537e-02, misfit 1.28 of counting noise
+   primitive pairs, 10^6 to 10^15, degree 3: top coefficient 3.9137e-04, misfit 0.42 of counting noise
+   primitive pairs, 10^6 to 10^15, degree 4: top coefficient 2.4203e-06, misfit 0.42 of counting noise
+   primitive pairs, degree 3 with the top coefficient held at 12 C = 3.4722e-04: misfit 0.45
+   all pairs, 10^6 to 10^15, degree 3: top coefficient 4.0489e-03, misfit 0.43
+   all pairs, 10^6 to 10^15, degree 4: top coefficient 3.6844e-05, misfit 0.25
+8. FROM ALL PAIRS TO PRIMITIVE PAIRS (cube multiples; the Stieltjes constants)
+   primitive pairs up to x, from the quartic of all pairs: x^(1/3) * (-0.316862 + 0.0546299 L + 0.00805134 L^2 + 0.00034542 L^3)
+   below 10^6: counted 304 primitive pairs, predicted 289 (-5.08%, -0.89 of counting noise)
+   below 10^9: counted 7333 primitive pairs, predicted 7347 (+0.19%, +0.16 of counting noise)
+   below 10^12: counted 146040 primitive pairs, predicted 146264 (+0.15%, +0.59 of counting noise)
+   below 10^15: counted 2541168 primitive pairs, predicted 2540674 (-0.02%, -0.31 of counting noise)
+   over the 181 points from 10^6 to 10^15 the largest difference is 1.53 of counting noise
+9. THE CONSTANT FOR THE USUAL HEIGHT (largest coordinate at most B)
+   sigma_inf = 6.044151 (check: the density h integrates to 4.000000000, the area of the square)
+   the same from a second formula, (4/3) * integral of h(n) |1 - n|^(-2/3): 6.044151
+   Peyre and Tschinkel (arXiv:math/0009092) print 6.121864 for this density, computed numerically; that is 1.29% more
+   real densities of c1 (x^3 + y^3) + c2 (z^3 + t^3) = 0: closed form here, and the value printed by Peyre and Tschinkel
+     S4  (1, 1, 2, 2): 4.08403 here, 4.105301 printed, +0.52%
+     S5  (1, 1, 5, 5): 2.32375 here, 2.347970 printed, +1.04%
+     S6  (1, 1, 7, 7): 1.88058 here, 1.910125 printed, +1.57%
+     S7  (2, 2, 3, 3): 2.41926 here, 2.430506 printed, +0.46%
+     S8  (1, 1, 1, 1): 6.04415 here, 6.121864 printed, +1.29%
+   points with largest coordinate at most B ~ 0.048415 B (ln B)^3 ; primitive pairs with x1, y1, x2, y2 all at most B in size ~ 6.051837e-03 B (ln B)^3
+10. THE 56 CURVES AS ELLIPTIC CURVES (independent points among the points seen; nothing here bounds the rank from above)
+   independent points found on the 56 curves (a lower bound for the rank): 3 curves with 3, 19 curves with 4, 23 curves with 5, 9 curves with 6, 2 curves with 7
+   every seen point is a whole-number combination of them, rebuilt exactly by the group law: True
+   the test for independence: the part of a point's height not explained by the points kept before it.  Accepted points: at least 2.59.  Rejected points: at most 0.0040 in size
+     M = 1423214      at least 5: (113:-27:1) (225:-17:2) (341:-107:3) (2759:-1985:21) (9021:-9019:7) ; heights 4.74 5.42 5.85 7.96 9.11
+     M = 116776387    at least 6: (699:-608:1) (827:717:2) (1649:-1100:3) (12123:3502:25) (51957:-20725:104) (58573:27891:124) ; heights 6.59 6.93 7.45 9.42 10.88 11.04
+     M = 152551       at least 4: (54:-17:1) (55:-24:1) (178:-115:3) (705:-668:7) ; heights 4.00 4.03 5.22 6.59
+     M = 4058099857   at least 6: (1545:718:1) (1593:250:1) (3659:-2547:2) (20177:14295:14) (33578:-6515:21) (350851:-232899:196) ; heights 7.40 7.38 8.25 10.05 10.43 12.81
+     M = 3279211      at least 5: (1046:-1045:1) (1291:-779:8) (1931:-1688:9) (2305:-1481:14) (12791:-5303:84) ; heights 6.68 6.92 7.61 7.51 9.48
+     M = 82652823799  at least 7: (4007:2636:1) (17417:1847:4) (21787:-2162:5) (23711:16537:6) (155579:-144230:21) (362753:107839:84) (13841825:-13827538:463) ; heights 8.14 9.49 9.72 10.21 11.99 12.82 16.17
+     M = 284871769    at least 5: (656:137:1) (3893:1363:6) (4871:-2614:7) (5944:-1327:9) (9229:-1637:14) ; heights 6.22 8.30 8.25 8.70 8.86
+   points of canonical height up to 27.5 in those groups (one of each pair P, -P): 4227, of which 3465 were not seen by the search
+   canonical height minus log of the largest coordinate, over those points: -0.282 to 0.274
+   least number with 10 ways among those points: 933528127886302221000 = 152551 x 182910^3 = Cabtaxi(10)
+   least number with 11 ways among those points: 261858398098545372249216 = 1423214 x 568764^3 = N11
+   least number with 12 ways among those points: 1796086752557922708257372544 = 1423214 x 10806516^3 = N12
+   least number with 13 ways among those points: 308110458144384714689809795584 = 116776387 x 13818168^3 = the known bound
+   least number with 14 ways among those points: 3424462108508996825708504669331456 = 1423214 x 1340007984^3 = the known bound
+seconds 16

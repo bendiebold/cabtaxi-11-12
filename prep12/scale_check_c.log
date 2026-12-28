@@ -1,0 +1,4 @@
+A 100000..100050 d 1..2000 | N11 run 19358 records (9.9s) | N12 run 1200974 records (231.5s), of them with n <= N11: 19358 | SAME SET
+A 21..21 d 5000..5200 | N11 run 125495 records (4.6s) | N12 run 3538604 records (158.6s), of them with n <= N11: 125495 | SAME SET
+A 3000..3010 d 100000..100400 | N11 run 1059 records (0.6s) | N12 run 80685 records (7.1s), of them with n <= N11: 1059 | SAME SET
+A 1..1 d 30000..30050 | N11 run 69978 records (0.4s) | N12 run 1911098 records (30.0s), of them with n <= N11: 69978 | SAME SET

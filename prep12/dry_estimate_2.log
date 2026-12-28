@@ -1,0 +1,19 @@
+samples 2000000, live rows sampled 55007
+raw pairs      6.3398e+12 +- 1.1e+10   (exact 6.3544e+12)
+live rows      1.3707e+11 +- 1.8e+09
+lattices       8.4011e+14 +- 3.1e+13   (6129 per live row)
+expected points 5.6363e+16 +- 1.0e+15
+set-up time    7.0999e+08 s +- 3.1e+07  = 197219 core-hours on this machine (prep 3568 h, lattices 193650 h)
+by decade of A: decade, live rows, lattices, expected points, set-up hours
+  1e0  1.084e+09 5.689e+12 1.277e+15     1741
+  1e1  6.570e+09 4.774e+13 2.894e+15    11694
+  1e2  1.936e+10 1.598e+14 6.376e+15    44463
+  1e3  1.989e+10 1.662e+14 1.009e+16    39153
+  1e4  1.590e+10 9.186e+13 1.626e+16    18311
+  1e5  1.678e+10 7.964e+13 1.545e+16    17347
+  1e6  1.466e+10 8.203e+13 3.661e+15    13347
+  1e7  1.269e+10 7.793e+13 3.354e+14    17274
+  1e8  1.087e+10 5.851e+13 1.251e+13    13978
+  1e9  9.710e+09 4.439e+13 1.222e+11    11347
+  1e10 7.608e+09 2.345e+13 4.163e+08     7306
+  1e11 1.939e+09 2.919e+12 7.830e+05     1257

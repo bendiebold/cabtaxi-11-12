@@ -1,0 +1,51 @@
+{
+ "run": "m8",
+ "jobs": 57,
+ "closed": 57,
+ "missing": 0,
+ "missing_first": [],
+ "raw_pairs_covered": 7223030,
+ "raw_total": 7223030,
+ "covered_ok": true,
+ "records": 4274416,
+ "bytes": 102585984,
+ "core_seconds": 206.1,
+ "user_seconds": 202.4,
+ "fp": {
+  "n": 4274416,
+  "s1": 2704674517350689350,
+  "s2": 5068643548288807341,
+  "x": 8979543635919594508
+ },
+ "counters": {
+  "rows": 332891,
+  "live_rows": 332891,
+  "systems": 3814350,
+  "lattices_E": 154860900,
+  "lattices_C": 154860900,
+  "empty": 164497984,
+  "points": 5036448372,
+  "quadruples": 7493000,
+  "candidate_records": 9740960,
+  "unique_records": 4274416,
+  "screened_in": 48102750,
+  "too_big": 0,
+  "index_checked": 0,
+  "emit_small": 7508544,
+  "emit_big": 0,
+  "cache_flushes": 0,
+  "noncanonical_skipped": 5466544,
+  "raw_pairs": 7223030,
+  "prim_new": 1057134,
+  "prim_repeats": 6435866,
+  "prim_flushes": 0,
+  "prim_grows": 17,
+  "sum_pass": 574470090
+ },
+ "hosts": {
+  "4f8e95445d335957": 43,
+  "3398e3caad677f45": 13,
+  "4bb03fda6a313ad1": 1
+ },
+ "time": "2026-12-24 05:24:32"
+}

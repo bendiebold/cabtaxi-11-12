@@ -1,0 +1,14 @@
+{
+ "method": "time_sample.py runs rows of the dry sample for real with rs17 on one machine and scales up by the sample weights. Rows with more than 1e8 expected lattice points are not run; their time is taken from the time per lattice point measured on parts of such rows.",
+ "cabtaxi11_table": {"estimate_hours": 1215, "the_run_with_rs17_hours": 1233},
+ "cabtaxi12_table": {
+  "rows_timed": 10000,
+  "light_rows_hours": 64610, "light_rows_standard_error_hours": 3471,
+  "heavy_rows_hours_at_one_flat_number_of_1.77_ns_per_point": 14003,
+  "heavy_rows_hours_with_the_shape_of_the_row": 10781,
+  "total_hours_first_sample_flat_number": 77272,
+  "total_hours_second_sample_flat_number": 78613,
+  "total_hours_second_sample_with_the_shape_of_the_row": 75392,
+  "job_list_model_total_hours": 79695
+ }
+}

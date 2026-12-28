@@ -1,0 +1,21 @@
+Runs of 27 December 2026 (the same method, run inside the project's notebook; the seeds there were 20261227_2 and 20261227_6,
+so a rerun of mc_box_density.py gives other counts with the same meaning).
+
+Fermat cubic, coefficients 1 1 1 1:
+  points 4.500e+09 in 221 s; counts in the shells [1659595, 1633333, 3240049, 6389664]
+  real density g0 = 6.0508 +- 0.0068 ; cusp coefficient k = 3.253 +- 0.069 ; chi^2 = 6.58 on 2 degrees of freedom
+  closed form (insights1.py, section 9): 6.044151 ; printed by Peyre and Tschinkel: 6.121864
+  distance of the Monte Carlo from the closed form: +1.0 sigma ; from the printed value: -10.5 sigma
+
+Coefficients 1 1 7 7 (shells four times wider):
+  points 2.360e+09 in 150 s; counts in the shells [1072254, 1048727, 2070790, 4063690]
+  real density g0 = 1.8817 +- 0.0026 ; chi^2 = 5.22 on 2 degrees of freedom
+  closed form: 1.880580 ; printed by Peyre and Tschinkel: 1.910125
+  distance of the Monte Carlo from the closed form: +0.4 sigma ; from the printed value: -11.0 sigma
+
+An earlier run with nested windows (4.8e8 points, half-widths 2e-3 down to 7.8e-6) read 5.7406 +- 0.0049 at half-width 2e-3,
+where the closed form predicts 5.7414 for that window.
+
+edge_height.c, run with 100000: 12 primitive pairs of ways have largest coordinate exactly 100,000 (156 pairs in all).
+With the 1,517,196 primitive pairs below 100,000 that makes 8 x 1,517,208 = 12,137,664 points of height at most 100,000,
+the number printed by Peyre and Tschinkel.

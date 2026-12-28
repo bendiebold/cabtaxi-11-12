@@ -1,0 +1,1454 @@
+{
+"what": "finished whole jobs of pilots 1 and 2 that had rows to solve: the time they took, the time planned for them then, and the time the version 3 model gives for the same rectangle [Alo, Ahi, dlo, dhi]",
+"jobs": 111,
+"actual_over_version_3_model": {
+"min": 0.15,
+"median": 0.97,
+"max": 2.51
+},
+"rows": [
+{
+"pilot": 1,
+"rect": [
+1,
+1,
+812150348,
+846058703
+],
+"actual_s": 869.98,
+"planned_s_then": 900.0,
+"version_3_model_s": 780.1,
+"points": 1132740176
+},
+{
+"pilot": 1,
+"rect": [
+9,
+9,
+220,
+246
+],
+"actual_s": 709.19,
+"planned_s_then": 874.8,
+"version_3_model_s": 808.6,
+"points": 494309158568
+},
+{
+"pilot": 1,
+"rect": [
+9,
+9,
+502,
+579
+],
+"actual_s": 961.84,
+"planned_s_then": 803.4,
+"version_3_model_s": 978.6,
+"points": 454001689056
+},
+{
+"pilot": 1,
+"rect": [
+1,
+1,
+283668862,
+311430156
+],
+"actual_s": 714.16,
+"planned_s_then": 900.0,
+"version_3_model_s": 780.1,
+"points": 2027909345
+},
+{
+"pilot": 1,
+"rect": [
+3,
+3,
+1628242698,
+1710044706
+],
+"actual_s": 1080.45,
+"planned_s_then": 900.0,
+"version_3_model_s": 1560.2,
+"points": 0
+},
+{
+"pilot": 1,
+"rect": [
+7,
+7,
+1584,
+1715
+],
+"actual_s": 3019.51,
+"planned_s_then": 850.8,
+"version_3_model_s": 3122.4,
+"points": 480979454704
+},
+{
+"pilot": 1,
+"rect": [
+9,
+9,
+1761503314,
+1836844222
+],
+"actual_s": 1035.71,
+"planned_s_then": 900.0,
+"version_3_model_s": 1560.2,
+"points": 704433514
+},
+{
+"pilot": 1,
+"rect": [
+97,
+97,
+540,
+545
+],
+"actual_s": 722.11,
+"planned_s_then": 1117.1,
+"version_3_model_s": 849.0,
+"points": 631265684860
+},
+{
+"pilot": 1,
+"rect": [
+52,
+52,
+219,
+224
+],
+"actual_s": 296.68,
+"planned_s_then": 412.2,
+"version_3_model_s": 308.7,
+"points": 232901256896
+},
+{
+"pilot": 1,
+"rect": [
+25,
+25,
+55,
+58
+],
+"actual_s": 1142.79,
+"planned_s_then": 1555.6,
+"version_3_model_s": 1139.8,
+"points": 878867924300
+},
+{
+"pilot": 1,
+"rect": [
+28,
+28,
+1293,
+1592
+],
+"actual_s": 980.9,
+"planned_s_then": 893.7,
+"version_3_model_s": 1011.4,
+"points": 505199915224
+},
+{
+"pilot": 1,
+"rect": [
+61,
+61,
+1722,
+1811
+],
+"actual_s": 605.9,
+"planned_s_then": 890.5,
+"version_3_model_s": 847.3,
+"points": 503464061160
+},
+{
+"pilot": 1,
+"rect": [
+27,
+27,
+94,
+99
+],
+"actual_s": 443.12,
+"planned_s_then": 665.7,
+"version_3_model_s": 495.0,
+"points": 376101728096
+},
+{
+"pilot": 1,
+"rect": [
+109,
+109,
+42,
+46
+],
+"actual_s": 1269.46,
+"planned_s_then": 1674.9,
+"version_3_model_s": 1201.9,
+"points": 946345357644
+},
+{
+"pilot": 1,
+"rect": [
+409,
+409,
+690,
+733
+],
+"actual_s": 707.02,
+"planned_s_then": 889.8,
+"version_3_model_s": 648.4,
+"points": 502971131828
+},
+{
+"pilot": 1,
+"rect": [
+279,
+279,
+52,
+63
+],
+"actual_s": 298.93,
+"planned_s_then": 352.0,
+"version_3_model_s": 252.0,
+"points": 198883499000
+},
+{
+"pilot": 1,
+"rect": [
+327,
+327,
+22,
+36
+],
+"actual_s": 771.52,
+"planned_s_then": 816.3,
+"version_3_model_s": 583.7,
+"points": 461247153552
+},
+{
+"pilot": 1,
+"rect": [
+463,
+463,
+24,
+25
+],
+"actual_s": 1304.81,
+"planned_s_then": 1356.4,
+"version_3_model_s": 969.6,
+"points": 766416717340
+},
+{
+"pilot": 1,
+"rect": [
+4557,
+4557,
+502,
+3501
+],
+"actual_s": 1040.84,
+"planned_s_then": 900.0,
+"version_3_model_s": 1731.3,
+"points": 1077056383920
+},
+{
+"pilot": 1,
+"rect": [
+1501,
+1501,
+111,
+139
+],
+"actual_s": 760.67,
+"planned_s_then": 826.2,
+"version_3_model_s": 590.8,
+"points": 466974619916
+},
+{
+"pilot": 1,
+"rect": [
+6802178,
+6802645,
+1,
+1929578421
+],
+"actual_s": 1519.06,
+"planned_s_then": 900.1,
+"version_3_model_s": 947.4,
+"points": 85620045856
+},
+{
+"pilot": 1,
+"rect": [
+5058738,
+5058970,
+1,
+1929578421
+],
+"actual_s": 877.98,
+"planned_s_then": 900.7,
+"version_3_model_s": 921.0,
+"points": 69058783904
+},
+{
+"pilot": 1,
+"rect": [
+5743680,
+5744104,
+1,
+1929578421
+],
+"actual_s": 1670.65,
+"planned_s_then": 902.1,
+"version_3_model_s": 950.8,
+"points": 102817557644
+},
+{
+"pilot": 1,
+"rect": [
+81533595,
+81540164,
+1,
+1929578421
+],
+"actual_s": 969.02,
+"planned_s_then": 900.0,
+"version_3_model_s": 906.4,
+"points": 17260784400
+},
+{
+"pilot": 1,
+"rect": [
+97698130,
+97706203,
+1,
+1929578421
+],
+"actual_s": 989.32,
+"planned_s_then": 900.0,
+"version_3_model_s": 906.2,
+"points": 15958414316
+},
+{
+"pilot": 1,
+"rect": [
+11137610,
+11138336,
+1,
+1929578421
+],
+"actual_s": 1231.56,
+"planned_s_then": 900.8,
+"version_3_model_s": 895.7,
+"points": 53196587924
+},
+{
+"pilot": 1,
+"rect": [
+28881258,
+28883751,
+1,
+1929578421
+],
+"actual_s": 1589.83,
+"planned_s_then": 900.1,
+"version_3_model_s": 898.6,
+"points": 40685241092
+},
+{
+"pilot": 1,
+"rect": [
+17641827,
+17643049,
+1,
+1929578421
+],
+"actual_s": 1439.17,
+"planned_s_then": 900.0,
+"version_3_model_s": 891.2,
+"points": 48540096480
+},
+{
+"pilot": 1,
+"rect": [
+12324445,
+12325261,
+1,
+1929578421
+],
+"actual_s": 1405.41,
+"planned_s_then": 900.8,
+"version_3_model_s": 895.0,
+"points": 57414599648
+},
+{
+"pilot": 1,
+"rect": [
+15638391,
+15639473,
+1,
+1929578421
+],
+"actual_s": 1288.3,
+"planned_s_then": 900.2,
+"version_3_model_s": 892.3,
+"points": 51099631588
+},
+{
+"pilot": 1,
+"rect": [
+63002647,
+63007538,
+1,
+1929578421
+],
+"actual_s": 964.35,
+"planned_s_then": 900.0,
+"version_3_model_s": 906.8,
+"points": 22555192008
+},
+{
+"pilot": 1,
+"rect": [
+273127390,
+273171377,
+1,
+1929578421
+],
+"actual_s": 1084.04,
+"planned_s_then": 900.0,
+"version_3_model_s": 902.0,
+"points": 10852373760
+},
+{
+"pilot": 1,
+"rect": [
+130331747,
+130346821,
+1,
+1929578421
+],
+"actual_s": 1174.78,
+"planned_s_then": 900.0,
+"version_3_model_s": 901.7,
+"points": 16968383432
+},
+{
+"pilot": 1,
+"rect": [
+281954060,
+281999707,
+1,
+1929578421
+],
+"actual_s": 1128.15,
+"planned_s_then": 900.0,
+"version_3_model_s": 902.0,
+"points": 10726654920
+},
+{
+"pilot": 1,
+"rect": [
+926585694,
+926764801,
+1,
+1929578421
+],
+"actual_s": 656.59,
+"planned_s_then": 900.0,
+"version_3_model_s": 902.3,
+"points": 3360366068
+},
+{
+"pilot": 1,
+"rect": [
+153886374,
+153904684,
+1,
+1929578421
+],
+"actual_s": 1021.7,
+"planned_s_then": 900.0,
+"version_3_model_s": 901.6,
+"points": 14620561612
+},
+{
+"pilot": 1,
+"rect": [
+829319250,
+829483618,
+1,
+1929578421
+],
+"actual_s": 787.25,
+"planned_s_then": 900.0,
+"version_3_model_s": 902.3,
+"points": 3883157624
+},
+{
+"pilot": 1,
+"rect": [
+931257790,
+931438214,
+1,
+1929578421
+],
+"actual_s": 703.48,
+"planned_s_then": 900.0,
+"version_3_model_s": 902.3,
+"points": 3305698872
+},
+{
+"pilot": 1,
+"rect": [
+125407394,
+125421816,
+1,
+1929578421
+],
+"actual_s": 1197.85,
+"planned_s_then": 900.0,
+"version_3_model_s": 901.7,
+"points": 17505246972
+},
+{
+"pilot": 1,
+"rect": [
+9772886526,
+9778724948,
+1,
+1929578421
+],
+"actual_s": 839.17,
+"planned_s_then": 900.0,
+"version_3_model_s": 903.0,
+"points": 545751659
+},
+{
+"pilot": 1,
+"rect": [
+4305314609,
+4307645353,
+1,
+1929578421
+],
+"actual_s": 1038.07,
+"planned_s_then": 900.0,
+"version_3_model_s": 903.0,
+"points": 1498390599
+},
+{
+"pilot": 1,
+"rect": [
+4553901166,
+4556390441,
+1,
+1929578421
+],
+"actual_s": 1043.59,
+"planned_s_then": 900.0,
+"version_3_model_s": 903.0,
+"points": 1400494647
+},
+{
+"pilot": 1,
+"rect": [
+6541136880,
+6545192498,
+1,
+1929578421
+],
+"actual_s": 994.16,
+"planned_s_then": 900.0,
+"version_3_model_s": 903.0,
+"points": 993230326
+},
+{
+"pilot": 1,
+"rect": [
+1910010309,
+1910885444,
+1,
+1929578421
+],
+"actual_s": 1211.07,
+"planned_s_then": 900.0,
+"version_3_model_s": 903.0,
+"points": 3395843120
+},
+{
+"pilot": 1,
+"rect": [
+7028739148,
+7033044834,
+1,
+1929578421
+],
+"actual_s": 1013.62,
+"planned_s_then": 900.0,
+"version_3_model_s": 903.0,
+"points": 899704720
+},
+{
+"pilot": 1,
+"rect": [
+3379580290,
+3381391864,
+1,
+1929578421
+],
+"actual_s": 1089.15,
+"planned_s_then": 900.0,
+"version_3_model_s": 903.0,
+"points": 1967589756
+},
+{
+"pilot": 1,
+"rect": [
+2360154783,
+2361227257,
+1,
+1929578421
+],
+"actual_s": 864.51,
+"planned_s_then": 900.0,
+"version_3_model_s": 903.0,
+"points": 2612453208
+},
+{
+"pilot": 1,
+"rect": [
+40555879101,
+40577427294,
+1,
+1929578421
+],
+"actual_s": 692.05,
+"planned_s_then": 900.0,
+"version_3_model_s": 900.2,
+"points": 68855662
+},
+{
+"pilot": 1,
+"rect": [
+82314431554,
+82371788625,
+1,
+1929578421
+],
+"actual_s": 837.1,
+"planned_s_then": 900.0,
+"version_3_model_s": 900.2,
+"points": 24140991
+},
+{
+"pilot": 1,
+"rect": [
+52453868953,
+52490813778,
+1,
+1929578421
+],
+"actual_s": 735.44,
+"planned_s_then": 900.0,
+"version_3_model_s": 900.2,
+"points": 45764946
+},
+{
+"pilot": 1,
+"rect": [
+36461722241,
+36483270434,
+1,
+1929578421
+],
+"actual_s": 661.92,
+"planned_s_then": 900.0,
+"version_3_model_s": 900.2,
+"points": 80691484
+},
+{
+"pilot": 1,
+"rect": [
+61032003991,
+61078919688,
+1,
+1929578421
+],
+"actual_s": 792.71,
+"planned_s_then": 900.0,
+"version_3_model_s": 900.2,
+"points": 41180408
+},
+{
+"pilot": 1,
+"rect": [
+34736757966,
+34754590363,
+1,
+1929578421
+],
+"actual_s": 540.69,
+"planned_s_then": 900.0,
+"version_3_model_s": 900.2,
+"points": 80507742
+},
+{
+"pilot": 1,
+"rect": [
+83518930066,
+83576287137,
+1,
+1929578421
+],
+"actual_s": 694.25,
+"planned_s_then": 900.0,
+"version_3_model_s": 900.2,
+"points": 23764643
+},
+{
+"pilot": 1,
+"rect": [
+28960318112,
+28980012752,
+1,
+1929578421
+],
+"actual_s": 718.05,
+"planned_s_then": 900.0,
+"version_3_model_s": 900.2,
+"points": 131182615
+},
+{
+"pilot": 1,
+"rect": [
+235776935958,
+235996983686,
+1,
+1929578421
+],
+"actual_s": 798.64,
+"planned_s_then": 900.0,
+"version_3_model_s": 902.8,
+"points": 3046304
+},
+{
+"pilot": 1,
+"rect": [
+138919395258,
+139013254770,
+1,
+1929578421
+],
+"actual_s": 856.74,
+"planned_s_then": 900.0,
+"version_3_model_s": 902.8,
+"points": 8889118
+},
+{
+"pilot": 1,
+"rect": [
+173172410397,
+173397831321,
+1,
+1929578421
+],
+"actual_s": 868.63,
+"planned_s_then": 900.0,
+"version_3_model_s": 902.8,
+"points": 4978487
+},
+{
+"pilot": 1,
+"rect": [
+161450522297,
+161675943221,
+1,
+1929578421
+],
+"actual_s": 884.96,
+"planned_s_then": 900.0,
+"version_3_model_s": 902.8,
+"points": 5437160
+},
+{
+"pilot": 1,
+"rect": [
+101751028110,
+101844887622,
+1,
+1929578421
+],
+"actual_s": 688.15,
+"planned_s_then": 900.0,
+"version_3_model_s": 902.8,
+"points": 13959044
+},
+{
+"pilot": 1,
+"rect": [
+106350144247,
+106444003759,
+1,
+1929578421
+],
+"actual_s": 818.1,
+"planned_s_then": 900.0,
+"version_3_model_s": 902.8,
+"points": 13215275
+},
+{
+"pilot": 1,
+"rect": [
+128782567854,
+128876427366,
+1,
+1929578421
+],
+"actual_s": 867.94,
+"planned_s_then": 900.0,
+"version_3_model_s": 902.8,
+"points": 9877996
+},
+{
+"pilot": 1,
+"rect": [
+247219417866,
+247439465594,
+1,
+1929578421
+],
+"actual_s": 935.76,
+"planned_s_then": 900.0,
+"version_3_model_s": 902.8,
+"points": 2847040
+},
+{
+"pilot": 1,
+"rect": [
+259,
+259,
+78,
+78
+],
+"actual_s": 2070.65,
+"planned_s_then": 2875.5,
+"version_3_model_s": 2061.4,
+"points": 1624753029368
+},
+{
+"pilot": 1,
+"rect": [
+79,
+79,
+72,
+72
+],
+"actual_s": 2863.58,
+"planned_s_then": 3811.3,
+"version_3_model_s": 2751.3,
+"points": 2153403428308
+},
+{
+"pilot": 2,
+"rect": [
+3,
+3,
+101,
+108
+],
+"actual_s": 791.99,
+"planned_s_then": 846.3,
+"version_3_model_s": 849.6,
+"points": 478163144504
+},
+{
+"pilot": 2,
+"rect": [
+3,
+3,
+513258294,
+576259195
+],
+"actual_s": 837.11,
+"planned_s_then": 900.0,
+"version_3_model_s": 780.1,
+"points": 9622832
+},
+{
+"pilot": 2,
+"rect": [
+1,
+1,
+981692128,
+1015956518
+],
+"actual_s": 834.46,
+"planned_s_then": 900.0,
+"version_3_model_s": 780.1,
+"points": 990433034
+},
+{
+"pilot": 2,
+"rect": [
+1,
+1,
+1744282992,
+1779033468
+],
+"actual_s": 757.55,
+"planned_s_then": 900.0,
+"version_3_model_s": 780.1,
+"points": 661028388
+},
+{
+"pilot": 2,
+"rect": [
+1,
+1,
+879967060,
+913875415
+],
+"actual_s": 859.62,
+"planned_s_then": 900.0,
+"version_3_model_s": 780.1,
+"points": 1066696877
+},
+{
+"pilot": 2,
+"rect": [
+97,
+97,
+1350,
+1391
+],
+"actual_s": 465.3,
+"planned_s_then": 773.6,
+"version_3_model_s": 642.2,
+"points": 437336751948
+},
+{
+"pilot": 2,
+"rect": [
+21,
+21,
+1425885798,
+1462861983
+],
+"actual_s": 540.25,
+"planned_s_then": 900.0,
+"version_3_model_s": 795.1,
+"points": 711760
+},
+{
+"pilot": 2,
+"rect": [
+39,
+39,
+1540,
+1899
+],
+"actual_s": 929.61,
+"planned_s_then": 895.6,
+"version_3_model_s": 958.2,
+"points": 506418371000
+},
+{
+"pilot": 2,
+"rect": [
+61,
+61,
+154599222,
+176320107
+],
+"actual_s": 1247.96,
+"planned_s_then": 900.0,
+"version_3_model_s": 795.1,
+"points": 362939668
+},
+{
+"pilot": 2,
+"rect": [
+67,
+67,
+1800,
+1889
+],
+"actual_s": 745.44,
+"planned_s_then": 882.0,
+"version_3_model_s": 828.3,
+"points": 498683783112
+},
+{
+"pilot": 2,
+"rect": [
+73,
+73,
+1626922425,
+1657908451
+],
+"actual_s": 937.04,
+"planned_s_then": 900.0,
+"version_3_model_s": 795.1,
+"points": 3394748
+},
+{
+"pilot": 2,
+"rect": [
+351,
+351,
+425756764,
+457110761
+],
+"actual_s": 535.38,
+"planned_s_then": 900.0,
+"version_3_model_s": 796.0,
+"points": 14342952
+},
+{
+"pilot": 2,
+"rect": [
+237,
+237,
+377202051,
+402163181
+],
+"actual_s": 489.72,
+"planned_s_then": 900.0,
+"version_3_model_s": 796.0,
+"points": 20624776
+},
+{
+"pilot": 2,
+"rect": [
+892,
+892,
+133117,
+3966429
+],
+"actual_s": 2188.71,
+"planned_s_then": 900.0,
+"version_3_model_s": 2213.1,
+"points": 144101628600
+},
+{
+"pilot": 2,
+"rect": [
+100,
+100,
+1103964365,
+1138330243
+],
+"actual_s": 391.97,
+"planned_s_then": 900.0,
+"version_3_model_s": 796.0,
+"points": 146893698
+},
+{
+"pilot": 2,
+"rect": [
+421,
+421,
+270,
+289
+],
+"actual_s": 655.21,
+"planned_s_then": 831.2,
+"version_3_model_s": 598.4,
+"points": 469751298148
+},
+{
+"pilot": 2,
+"rect": [
+121,
+121,
+1378438848,
+1412804726
+],
+"actual_s": 762.39,
+"planned_s_then": 900.0,
+"version_3_model_s": 796.0,
+"points": 667829895
+},
+{
+"pilot": 2,
+"rect": [
+7069,
+7069,
+3949,
+9593
+],
+"actual_s": 927.48,
+"planned_s_then": 900.0,
+"version_3_model_s": 650.0,
+"points": 901125951392
+},
+{
+"pilot": 2,
+"rect": [
+2172,
+2172,
+41239648,
+51298370
+],
+"actual_s": 220.96,
+"planned_s_then": 900.0,
+"version_3_model_s": 865.6,
+"points": 203233960
+},
+{
+"pilot": 2,
+"rect": [
+2347,
+2347,
+29453,
+94029
+],
+"actual_s": 774.77,
+"planned_s_then": 900.0,
+"version_3_model_s": 812.4,
+"points": 763933887904
+},
+{
+"pilot": 2,
+"rect": [
+7311,
+7311,
+32730046,
+39588781
+],
+"actual_s": 204.21,
+"planned_s_then": 614.7,
+"version_3_model_s": 591.2,
+"points": 710706544
+},
+{
+"pilot": 2,
+"rect": [
+4921,
+4921,
+1615,
+2907
+],
+"actual_s": 1118.54,
+"planned_s_then": 899.7,
+"version_3_model_s": 646.6,
+"points": 1171302391172
+},
+{
+"pilot": 2,
+"rect": [
+2268,
+2268,
+288019,
+3367387
+],
+"actual_s": 226.28,
+"planned_s_then": 900.0,
+"version_3_model_s": 1457.4,
+"points": 13235839464
+},
+{
+"pilot": 2,
+"rect": [
+39312,
+39312,
+3657556,
+6397759
+],
+"actual_s": 156.81,
+"planned_s_then": 900.0,
+"version_3_model_s": 1055.3,
+"points": 3256097416
+},
+{
+"pilot": 2,
+"rect": [
+37668,
+37668,
+1,
+42777
+],
+"actual_s": 216.73,
+"planned_s_then": 900.0,
+"version_3_model_s": 617.9,
+"points": 131951863824
+},
+{
+"pilot": 2,
+"rect": [
+16603,
+16603,
+33950,
+151945
+],
+"actual_s": 805.14,
+"planned_s_then": 900.0,
+"version_3_model_s": 632.3,
+"points": 543663241408
+},
+{
+"pilot": 2,
+"rect": [
+14727,
+14727,
+7840712,
+10284852
+],
+"actual_s": 276.5,
+"planned_s_then": 900.0,
+"version_3_model_s": 1064.1,
+"points": 3814162248
+},
+{
+"pilot": 2,
+"rect": [
+89827,
+89827,
+274893,
+2534682
+],
+"actual_s": 2369.42,
+"planned_s_then": 900.0,
+"version_3_model_s": 942.8,
+"points": 326133009156
+},
+{
+"pilot": 2,
+"rect": [
+29827,
+29827,
+9402,
+55222
+],
+"actual_s": 906.87,
+"planned_s_then": 900.0,
+"version_3_model_s": 621.8,
+"points": 592739477388
+},
+{
+"pilot": 2,
+"rect": [
+172021,
+172021,
+1,
+1018757
+],
+"actual_s": 1098.41,
+"planned_s_then": 900.0,
+"version_3_model_s": 780.1,
+"points": 339518657840
+},
+{
+"pilot": 2,
+"rect": [
+125713,
+125713,
+1,
+1011433
+],
+"actual_s": 1381.75,
+"planned_s_then": 900.0,
+"version_3_model_s": 778.4,
+"points": 489979397064
+},
+{
+"pilot": 2,
+"rect": [
+129279,
+129279,
+1,
+1020247
+],
+"actual_s": 451.71,
+"planned_s_then": 900.0,
+"version_3_model_s": 780.6,
+"points": 133458043904
+},
+{
+"pilot": 2,
+"rect": [
+123427,
+123427,
+1,
+1014925
+],
+"actual_s": 1281.47,
+"planned_s_then": 900.0,
+"version_3_model_s": 779.2,
+"points": 456601557976
+},
+{
+"pilot": 2,
+"rect": [
+106213,
+106213,
+1013549,
+2725029
+],
+"actual_s": 1021.34,
+"planned_s_then": 632.6,
+"version_3_model_s": 910.7,
+"points": 62991857528
+},
+{
+"pilot": 2,
+"rect": [
+106983,
+106983,
+1,
+1018929
+],
+"actual_s": 465.73,
+"planned_s_then": 900.0,
+"version_3_model_s": 780.2,
+"points": 156303546912
+},
+{
+"pilot": 2,
+"rect": [
+26942103,
+26944360,
+1,
+1929578421
+],
+"actual_s": 1350.47,
+"planned_s_then": 900.2,
+"version_3_model_s": 899.1,
+"points": 42066607984
+},
+{
+"pilot": 2,
+"rect": [
+43152206,
+43154479,
+1,
+1929578421
+],
+"actual_s": 872.68,
+"planned_s_then": 900.3,
+"version_3_model_s": 905.6,
+"points": 19671602500
+},
+{
+"pilot": 2,
+"rect": [
+829606102,
+829770477,
+1,
+1929578421
+],
+"actual_s": 757.91,
+"planned_s_then": 900.0,
+"version_3_model_s": 902.3,
+"points": 3873413056
+},
+{
+"pilot": 2,
+"rect": [
+117591435,
+117604831,
+1,
+1929578421
+],
+"actual_s": 1231.81,
+"planned_s_then": 900.0,
+"version_3_model_s": 901.7,
+"points": 18790736672
+},
+{
+"pilot": 2,
+"rect": [
+1236848280,
+1237205987,
+1,
+1929578421
+],
+"actual_s": 902.28,
+"planned_s_then": 900.0,
+"version_3_model_s": 903.0,
+"points": 3535965644
+},
+{
+"pilot": 2,
+"rect": [
+7657054091,
+7661745470,
+1,
+1929578421
+],
+"actual_s": 953.28,
+"planned_s_then": 900.0,
+"version_3_model_s": 903.0,
+"points": 817398419
+},
+{
+"pilot": 2,
+"rect": [
+33466113714,
+33483946111,
+1,
+1929578421
+],
+"actual_s": 635.71,
+"planned_s_then": 900.0,
+"version_3_model_s": 900.2,
+"points": 84493660
+},
+{
+"pilot": 2,
+"rect": [
+88838522220,
+88895879291,
+1,
+1929578421
+],
+"actual_s": 835.28,
+"planned_s_then": 900.0,
+"version_3_model_s": 900.2,
+"points": 21671519
+},
+{
+"pilot": 2,
+"rect": [
+115242881008,
+115336740520,
+1,
+1929578421
+],
+"actual_s": 638.85,
+"planned_s_then": 900.0,
+"version_3_model_s": 902.8,
+"points": 11697107
+},
+{
+"pilot": 2,
+"rect": [
+283031125852,
+283251173580,
+1,
+1929578421
+],
+"actual_s": 973.36,
+"planned_s_then": 900.0,
+"version_3_model_s": 902.8,
+"points": 2322341
+},
+{
+"pilot": 2,
+"rect": [
+19,
+19,
+162,
+162
+],
+"actual_s": 1167.93,
+"planned_s_then": 1842.6,
+"version_3_model_s": 1445.0,
+"points": 1041059677584
+}
+]
+}

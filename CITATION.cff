@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use or check this work, please cite it as below."
+title: "Cabtaxi(11) and Cabtaxi(12): a row search with a machine-checked cap"
+authors:
+  - family-names: Diebold
+    given-names: Ben
+date-released: 2026-12-28
+doi: 10.5281/zenodo.25707426
+repository-code: "https://github.com/bendiebold/cabtaxi-11-12"
+version: "1.0"
+url: "https://bendiebold.com/cabtaxi/"
+abstract: >-
+  Claims: the least positive integer that is a sum of two integer cubes in eleven ways is
+  261858398098545372249216, and the least in twelve ways is 1796086752557922708257372544. The package holds
+  a Cap Theorem (which rows two ways of n must lie on) and a Row Theorem (a complete solution of one row),
+  both checked in Lean 4, the row search programs, the plans and ledgers of both searches, the counts, a
+  census of every number up to 1.7e22 with two or more ways, the 88 numbers with eleven ways below the
+  second value, the 168,743 primitive numbers with five or more ways up to it, and scripts that recheck all
+  of it. The write-up also tests Manin's conjecture, with Peyre's constant, on the pairs of ways the searches
+  found. Two further claims: numbers with 13 to 100 ways, upper bounds for Cabtaxi(13) to Cabtaxi(100) that
+  are checked in Lean, and a lower bound for Taxicab(7) of 8.09e26, if the search for 12 is right. The
+  proofs, programs and Lean files were written by AI systems (Claude, ChatGPT) under the author's direction.
+  The claims await independent verification.
+keywords:
+  - cabtaxi numbers
+  - taxicab numbers
+  - sums of two cubes
+  - Lean 4
+  - Eisenstein integers
+license: MIT

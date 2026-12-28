@@ -1,0 +1,6 @@
+jobs 352584, A groups 212397, A values tested 977415, faults 0, groups of several A with more than one piece 0, split jobs that are not single rows 0
+RESULT PASSED
+
+real	0m2.525s
+user	0m2.439s
+sys	0m0.084s

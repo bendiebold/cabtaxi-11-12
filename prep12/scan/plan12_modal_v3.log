@@ -1,0 +1,8 @@
+wrote pilot_rects.json.model
+jobs 352584  (split rows 810 with 5598 parts in all)  estimated hours 79695  largest job 1800 s  cover EXACT  pairs 6354356065503 = table
+single jobs over 2 x target: 0   under target/10: 33862
+wrote plan12_modal_v3.json 13045035 bytes sha256 81afdbd4ee5c8c18dc94b9f5a0fca223ff6895214ef6dbeaffd8996107a59c4c
+
+real	0m29.249s
+user	0m28.591s
+sys	0m0.580s

@@ -1,0 +1,116 @@
+PART 1. THE JOB LEDGERS
+search for 12: jobs 352584, processor-hours 91881.1, records 933042863095
+  rows solved 137642532933, lattices 8.3891e+14 (6095 a row), skipped by the tree test 42.2%, lattice points 6.6213e+16
+  by size of A (decade of the middle of a job's range): hours, share of hours, share of records
+    A ~ 1e0         722 h    0.8%    15.6980%
+    A ~ 1e1        1717 h    1.9%    20.2697%
+    A ~ 1e2        4541 h    4.9%    26.2434%
+    A ~ 1e3        9841 h   10.7%    23.1757%
+    A ~ 1e4       20615 h   22.4%    11.9268%
+    A ~ 1e5       22670 h   24.7%     2.5449%
+    A ~ 1e6       15202 h   16.5%     0.1398%
+    A ~ 1e7       10116 h   11.0%     0.0015%
+    A ~ 1e8        4075 h    4.4%     0.0000%
+    A ~ 1e9        1344 h    1.5%     0.0000%
+    A ~ 1e10        773 h    0.8%     0.0000%
+    A ~ 1e11        264 h    0.3%     0.0000%
+  A below 1e5: 40.7% of the hours, 97.31% of the records
+  A from 1e7: 18.0% of the hours, 0.0015% of the records;  A from 1e9: 2381 hours, 0 records
+  hours in jobs that lie wholly on rows with A d <= P, and in all jobs that touch such rows:
+    P =        36:      225 to      225 hours (0.2% to 0.2%)
+    P =       392:      659 to      683 hours (0.7% to 0.7%)
+    P =      1308:      965 to     1053 hours (1.1% to 1.1%)
+    P =      7320:     1543 to     1990 hours (1.7% to 2.2%)
+    P =     10000:     1665 to     2245 hours (1.8% to 2.4%)
+    P =    100000:     2732 to     8594 hours (3.0% to 9.4%)
+    P =   1000000:     4115 to    30941 hours (4.5% to 33.7%)
+  fit of a job's seconds: 0 s a row + 4.46e-07 s a lattice built + 1.4 ns a point; the three terms give 0, 60082 and 25816 hours
+  so about 70% of the time is set-up of rows and lattices and about 30% is the points (fit total 85898 hours against 91881)
+from 11 to 12: the bound grew 6859 times; processor-hours 1233.1 -> 91881.1 (x74.5, the power 0.488 of the bound); records x32.3 (power 0.393)
+  the same single row in both searches (177 rows): lattice points x82.8; power of the bound: median 0.5000, least 0.4999, largest 0.5000
+a search for 13 at the published bound (171.5 times N12), scaled with these powers: about 12 times the hours of the search for 12 (1.13e+06), about 7.1e+12 records
+  its small rows alone: x13.1; rows with A d <= 10,000: about 21810 to 29411 hours
+
+PART 2. PAIRS BY THE SIZE OF THEIR OWN ROW (pass over all pair records)
+pairs of numbers up to X0 (every pair is on record): 300848170208; above X0: 632194692887
+  own row <=           36:   8.498% of the pairs up to X0,   7.190% of those above
+  own row <=          392:  18.351% of the pairs up to X0,  15.658% of those above
+  own row <=         1308:  24.123% of the pairs up to X0,  20.679% of those above
+  own row <=         7320:  33.926% of the pairs up to X0,  29.313% of those above
+  own row <=        10000:  35.805% of the pairs up to X0,  30.985% of those above
+  own row <=       100000:  50.554% of the pairs up to X0,  44.322% of those above
+  own row <=      1000000:  65.731% of the pairs up to X0,  58.596% of those above
+  own row <=     10000000:  79.710% of the pairs up to X0,  72.622% of those above
+  own row <=    100000000:  90.522% of the pairs up to X0,  84.842% of those above
+  own row <=   1000000000:  96.857% of the pairs up to X0,  93.528% of those above
+  own row <=  10000000000:  99.466% of the pairs up to X0,  98.172% of those above
+  own row <= 100000000000:  99.992% of the pairs up to X0,  99.830% of those above
+
+PART 3. EVERY LISTED NUMBER WITH FIVE OR MORE WAYS (primitive numbers; a multiple has the same rows)
+self-test on N12: least own-row product 3, least cap with cover number 2: 12, with cover number 3: 36
+numbers read: 168743; pairs of ways: 1975256
+lemma for a pair (own row <= 0.8089 (n / g^3)^(4/9), g the common factor of the four numbers), checked in whole numbers: 0 failures; for pairs with g > 1 the bound is reached to at most 0.8408
+scaled-cover lemma (four or more ways sharing a factor): bound defined for 168743 numbers; cover number 3 later than the bound: 0 failures
+
+least cap with cover number 3, by number of ways (up to X0 = 9.9e25, where the list is complete)
+  ways  numbers        median           90%           99%          largest | largest set of pairwise far ways: at 10^4, at 10^6
+     5    83549         37772       1562028      23635020       1246462542 | 5, 5
+     6    16964          1200         24450        328116         18003468 | 6, 6
+     7     4726           186          2960         22724           275238 | 7, 4
+     8     1362            84          1026          4218             9308 | 5, 4
+     9      347            14           308          2139             4218 | 5, 3
+    10       92            14           392          1308             1308 | 6, 4
+    11       10            14           128           128              128 | 6, 3
+
+least cap with cover number 3, by number of ways (all listed, up to N12)
+  ways  numbers        median           90%           99%          largest | largest set of pairwise far ways: at 10^4, at 10^6
+     5   131109         67164       3194148      53304912       7250136822 | 5, 5
+     6    26475          1739         37791        549822         28352250 | 6, 6
+     7     7829           234          4158         38412          1296882 | 7, 5
+     8     2458           108          1308          4776            43623 | 6, 5
+     9      647            36           308          2607             7320 | 6, 4
+    10      187            14           392          1308             1308 | 6, 4
+    11       37            14           128           392              392 | 6, 3
+    12        1            36            36            36               36 | 6, 2
+
+numbers up to X0 by the largest set of ways that are pairwise far (complete for five or more ways)
+  far = no row with product <= 10000: 1 ways: 1173 numbers, 2 ways: 31860 numbers, 3 ways: 54640 numbers, 4 ways: 14654 numbers, 5 ways: 4633 numbers, 6 ways: 89 numbers, 7 ways: 1 numbers
+     a far set of 5 or more: 4723 numbers; by their number of ways {5: 4065, 6: 413, 7: 132, 8: 47, 9: 29, 10: 30, 11: 7}
+     a far set of 6 or more: 90 numbers; by their number of ways {6: 81, 7: 6, 10: 2, 11: 1}
+     a far set of 7 or more: 1 numbers; by their number of ways {7: 1}
+     a far set of 8 or more: 0 numbers; by their number of ways {}
+  far = no row with product <= 1000000: 1 ways: 22328 numbers, 2 ways: 71920 numbers, 3 ways: 12323 numbers, 4 ways: 446 numbers, 5 ways: 32 numbers, 6 ways: 1 numbers
+     a far set of 5 or more: 33 numbers; by their number of ways {5: 32, 6: 1}
+     a far set of 6 or more: 1 numbers; by their number of ways {6: 1}
+     a far set of 7 or more: 0 numbers; by their number of ways {}
+     a far set of 8 or more: 0 numbers; by their number of ways {}
+
+the number of each kind whose smallest own-row product is largest (every pair of its ways is far)
+   5 ways: n = 190274767809878798925094125 = 2088063295581660344857 x 45^3; least own-row product 34989516; cover number 3 from cap 234754550
+   6 ways: n = 85963923089425922516688384 = 6218455084593889070941 x 24^3; least own-row product 1110108; cover number 3 from cap 18003468
+   7 ways: n = 613394497943702351368128000 = 13147172881166459863 x 360^3; least own-row product 40932; cover number 3 from cap 1296882
+   8 ways: n = 1792632307089027441593267712 = 4788411855019 x 72072^3; least own-row product 1488; cover number 3 from cap 4662
+   9 ways: n = 1044344575011013643367000 = 21248733961 x 36630^3; least own-row product 420; cover number 3 from cap 2139
+  10 ways: n = 182427643564998714792000 = 82652823799 x 13020^3; least own-row product 234; cover number 3 from cap 392
+  11 ways: n = 400793532912302176398024000 = 82652823799 x 169260^3; least own-row product 234; cover number 3 from cap 392
+  12 ways: n = 1796086752557922708257372544 = 1423214 x 10806516^3; least own-row product 3; cover number 3 from cap 36
+
+scaled-cover bound, numbers with 8 to 12 ways (all listed)
+   8 ways:  2458 numbers; bound: median 73480, largest 7103595224; at most 10^4: 35.2%, 10^5: 53.6%, 10^6: 89.0%, 10^7: 98.1%; largest cap really needed 43623
+   9 ways:   647 numbers; bound: median 85557, largest 20874873; at most 10^4: 31.7%, 10^5: 59.4%, 10^6: 95.4%, 10^7: 99.8%; largest cap really needed 7320
+  10 ways:   187 numbers; bound: median 85557, largest 4527474363; at most 10^4: 28.3%, 10^5: 65.2%, 10^6: 92.0%, 10^7: 99.5%; largest cap really needed 1308
+  11 ways:    37 numbers; bound: median 85557, largest 1580804; at most 10^4: 21.6%, 10^5: 75.7%, 10^6: 97.3%, 10^7: 100.0%; largest cap really needed 392
+  12 ways:     1 numbers; bound: median 25445, largest 25445; at most 10^4: 0.0%, 10^5: 100.0%, 10^6: 100.0%, 10^7: 100.0%; largest cap really needed 36
+
+PART 4. THE BEST KNOWN NUMBERS WITH 13 TO 17 WAYS (published upper bounds; write-up, section 7c)
+  13 ways: least own-row product 2; cover number 2 from cap 2, cover number 3 from cap 14; largest far set at 10^4: 6, at 10^6: 3;
+      scaled-cover bound 85557 (4 ways share the factor 1151514); cap of a full search with C_11: 2.656e+12; denominators of its points [1, 2, 3, 4, 13, 19, 19, 38, 42, 104, 333, 513, 3108]
+  14 ways: least own-row product 3; cover number 2 from cap 12, cover number 3 from cap 36; largest far set at 10^4: 7, at 10^6: 3;
+      scaled-cover bound 25445 (4 ways share the factor 63809904); cap of a full search with C_11: 1.669e+14; denominators of its points [1, 2, 3, 7, 21, 63, 74, 74, 122, 124, 133, 444, 1708, 3472]
+  15 ways: least own-row product 2; cover number 2 from cap 2, cover number 3 from cap 14; largest far set at 10^4: 8, at 10^6: 3;
+      scaled-cover bound 85557 (4 ways share the factor 84060522); cap of a full search with C_11: 8.103e+14; denominators of its points [1, 2, 3, 4, 13, 19, 19, 38, 42, 104, 333, 511, 513, 3066, 3108]
+  16 ways: least own-row product 2; cover number 2 from cap 2, cover number 3 from cap 14; largest far set at 10^4: 9, at 10^6: 4;
+      scaled-cover bound 85557 (4 ways share the factor 1597149918); cap of a full search with C_11: 4.108e+16; denominators of its points [1, 2, 3, 4, 13, 19, 19, 38, 42, 104, 333, 511, 513, 3066, 3108, 52706]
+  17 ways: least own-row product 2; cover number 2 from cap 2, cover number 3 from cap 14; largest far set at 10^4: 9, at 10^6: 5;
+      scaled-cover bound 85557 (4 ways share the factor 10423504728); cap of a full search with C_11: 5.010e+17; denominators of its points [1, 2, 3, 4, 13, 19, 19, 38, 42, 104, 124, 333, 511, 513, 3066, 3108, 36704]
+
